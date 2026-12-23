@@ -1,11 +1,22 @@
-Idea. Think about what you own and what you owe. You might own a phone and have some savings. You might also owe your sister ten dollars. Writing both lists down on one day gives a snapshot of your money. A business does the same in its statement of financial position. It shows what the business owns, its assets, and what it owes, its liabilities, on a particular date.
-
-Method. For any item, ask two questions. First, does the business own it, or owe it? Second, will it be used up or paid within twelve months? If yes, it is current. If it lasts longer, it is non-current. Non-current assets are kept for more than a year, such as buildings, machinery and vehicles. Current assets are cash, or will become cash within a year, such as inventory and money owed by customers. Inventory is the stock of goods or materials the business holds. Current liabilities must be paid within twelve months, such as an overdraft or money owed to suppliers. Non-current liabilities are due after twelve months, such as a long-term bank loan. The statement also shows capital employed: the long-term money invested in the business, by its owners and through long-term loans. But some things are not on it at all. Sales, cost of sales and gross profit belong in the income statement.
-
-Worked example. Here is a real question from Paper two, November twenty twenty-three. Explain one purpose for a business of the statement of financial position. It is worth three marks: one purpose, then two linked steps. Mark one is the purpose. It shows whether the business will be able to pay the debts it owes in the near future. Mark two explains how. Managers compare current assets, such as cash and inventory, with current liabilities, such as money owed to suppliers. Mark three gives the result. If the liabilities are larger, managers can act early, for example by holding less inventory or arranging extra finance, before suppliers stop giving credit.
-
-Common mistake. Mistake one: calling a building, vehicle or factory a current asset. The business keeps these for years, so they are non-current. Mistake two: in an Explain question, just defining the statement. A definition earns nothing. Give a purpose, then link it to a decision and its result.
-
-Your turn. Now you try. A taxi firm has a five-year bank loan. State one non-current asset the taxi firm owns. Then decide: is the five-year loan a current or a non-current liability? Pause and decide.
-
-Answer. A good non-current asset is its taxis, because the firm owns them and keeps them for several years. The five-year loan is owed and is due after twelve months, so it is a non-current liability. Remember the method: ask whether it is owned or owed, then use the twelve-month rule. For purpose questions, give the purpose, a link and a result. Now try the practice questions for this type.
+Think of a rickshaw driver. He owns his rickshaw and the cash in his pocket. Things a business owns are called assets. He also owes money to a friend. Money a business owes is called a liability.
+A business writes both lists on one page, for one date. In the exam, you write: statement of financial position.
+Now one rule splits everything. One year. A non-current asset is kept for longer than a year, like a van or a building. A current asset turns into cash within a year, like the goods on the shelf.
+Copy these four. A non-current asset is an investment owned for longer than a year. A current asset is likely to be turned into cash within a year.
+A current liability is a debt that is payable within twelve months. Non-current liabilities are debts that are payable after twelve months.
+And inventory is the goods a business has for sale.
+Why would anyone read this page? An owner or a bank can look at it and ask, can this business pay what it owes?
+Step one. Ask: is it owned, or owed? Step two. Ask: within a year, or longer?
+Step three. If the question asks you to State an asset, pick one that this business would really have. Step four. For Explain, give one purpose, then what the business does, then why that helps.
+And remember, sales and gross profit never go on this page. They belong to a different statement, about income over a period of time.
+Exam trap! A vehicle or a building is not a current asset. Cash is.
+Second trap. When asked for a purpose, do not just say what the statement is. The scheme says: no marks are awarded for a definition.
+A real exam question, November twenty twenty-three, Paper two. Explain one purpose for a business of the statement of financial position. Three marks.
+Purpose: see the liabilities, what the business owes. This means that it may want to spend less. It can do that by holding less stock. Stock is another word for inventory.
+That matches the mark scheme. Three links, three marks.
+Take a moment... and read the mark scheme.
+The scheme accepts another chain too. See how the business is performing. It may expand if it has the funds, by introducing new products to sell. Funds means money.
+Your turn! November twenty twenty-four, Paper one. Saha is a small business in Turkiye. It designs and manufactures robots, used in hospitals, hotels and restaurants. State one non-current asset that Saha is likely to have. One mark.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Saha is likely to have machinery which is used to manufacture the robots. Or vehicles that are used to deliver robots. Either one earns the mark.
+Remember. Assets are owned. Liabilities are owed. And one year is the line between current and non-current.
+Writing only, machinery, is risky. Add what Saha does with it, so the examiner can see you mean this business.

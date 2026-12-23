@@ -1,11 +1,20 @@
-Idea. Think about your own money. On Monday you have twenty dollars. During the week you earn fifteen dollars and spend twelve. Money in minus money out is fifteen minus twelve, which is three dollars. This is the net cash flow. Add it to what you started with. Twenty plus three is twenty-three dollars. This is the closing balance, and it becomes next week's opening balance.
-
-Method. Step one: if there is more than one line, add up all the inflows and all the outflows. Step two: net cash flow is inflows minus outflows. Five thousand minus five thousand five hundred is minus five hundred. Keep the minus sign. Step three: if the closing balance is asked for, add net cash flow to the opening balance. Two thousand plus minus five hundred is one thousand five hundred dollars. Step four: if a figure is missing, rearrange. Outflows equal inflows minus net cash flow. Step five: check whether the question wants net cash flow or the closing balance.
-
-Worked example. Here is a real exam question from June 2024, Paper one. Using Figure three, calculate the closing balance. It is worth two marks. Figure three, in euros, shows an opening balance of sixteen thousand, a cash inflow of twenty-two thousand, and a cash outflow of twenty thousand. Net cash flow is twenty-two thousand minus twenty thousand, which is two thousand. Then the closing balance. Sixteen thousand plus two thousand is eighteen thousand euros.
-
-Common mistake. A common mistake is adding the inflow and outflow together. Net cash flow is a subtraction. Another is giving the wrong line. If the question asks for net cash flow, do not give the closing balance, or the other way round.
-
-Your turn. Now you try. A café has an opening balance of three thousand dollars. In May its cash inflows are seven thousand four hundred and its cash outflows are nine thousand one hundred. Calculate the net cash flow and the closing balance. Pause here and work it out.
-
-Answer. Net cash flow is seven thousand four hundred minus nine thousand one hundred, which is minus one thousand seven hundred dollars. Closing balance is three thousand plus minus one thousand seven hundred, which is one thousand three hundred dollars. That becomes June's opening balance. Remember the method: total the inflows and outflows, net cash flow is in minus out, and closing balance is opening plus net. Now try the practice questions.
+Think of a shop in your bazaar. All month, money comes in when people buy. And money goes out for stock and rent. In the exam, you write: cash inflow, and cash outflow.
+Take what went out away from what came in. That answer is the net cash flow. Net means what is left after taking away. In the exam, you write: cash inflow minus outflow.
+Now, the shopkeeper already had some money in the drawer when the month began. That is the opening balance. Add the net cash flow, and you get what is there at the end. The closing balance.
+Copy these two lines. First, net cash flow is inflow minus outflow. Second, closing balance is opening balance plus net cash flow.
+A cash flow forecast is a table that guesses the money coming in and going out in the months ahead. Like your mother planning the house money before the month starts.
+One more thing. The money left at the end of this month is the money you start with next month. So this month's closing balance is next month's... opening balance.
+Step one. Read which figure the question wants. Step two. Put the numbers into the formula. The scheme gives a mark for correctly substituting numbers into formula. Substituting means putting numbers in.
+Step three. Work it out, and show every line. Step four. If a line is missing, turn the sum around. All the money in, minus the net cash flow, gives the money out.
+And if the answer comes out below zero, do not worry. It means more money went out than came in. Write the minus sign clearly, and write the pound or euro sign the question uses.
+Exam trap! Stopping too early. In one question, twenty-eight thousand pounds came in, and fifty-six thousand went out. Minus twenty-eight thousand is only the net cash flow.
+The question wanted the closing balance. Add the opening balance of twenty thousand pounds too, and keep the minus sign. The answer is minus eight thousand pounds.
+A real exam question, June twenty twenty-four, Paper one. The opening balance is sixteen thousand euros. Cash inflow is twenty-two thousand. Cash outflow is twenty thousand. Calculate the closing balance. Two marks.
+First the net cash flow. Twenty-two thousand minus twenty thousand equals two thousand. Then sixteen thousand plus two thousand equals eighteen thousand.
+That is the mark scheme, one mark for each line.
+Take a moment... and read the mark scheme.
+Your turn! November twenty twenty-four, Paper one. This time a line is missing. Sales are twenty-four thousand pounds. Other income is five thousand. Net cash flow is eleven thousand. Calculate the cash outflow. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. First add the money in. Twenty-nine thousand. Then take away the net cash flow. The cash outflow is eighteen thousand pounds.
+Remember. In minus out is the net cash flow. Opening balance plus net cash flow is the closing balance.
+If you got eighteen thousand, both marks are yours. If you stopped at twenty-nine thousand, you earned one mark for the working. So always show your working.

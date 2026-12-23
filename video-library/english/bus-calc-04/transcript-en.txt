@@ -1,11 +1,19 @@
-Idea. Imagine you sell cupcakes at a school fair for two dollars each, and you sell forty. You receive two times forty, which is eighty dollars. That money is your revenue. Pay works the same way. Remuneration is the total reward paid to employees. If you earn ten dollars an hour for six hours, your pay is sixty dollars.
-
-Method. Step one, find the rate: the price per item, or the pay per hour. For revenue, always use the selling price, not a cost. Step two, find every quantity. Watch the time period. Five sales every month for a year means five times twelve. If there are several shops or factories, add them together first. Step three, multiply the rate by the total quantity. Step four, write the currency and round as asked.
-
-Worked example. Here is a real question from Paper one in November 2024, about a robot maker in Türkiye. Each battery pack sells for ninety dollars, and it sold five every month in 2023. Calculate the total revenue for the year. The rate is ninety dollars per pack. In one month, revenue is ninety times five, which is four hundred and fifty dollars. There are twelve months in a year. Four hundred and fifty times twelve is five thousand four hundred dollars. Or, sixty packs times ninety dollars gives the same.
-
-Common mistake. The most common mistake is stopping at one month. Four hundred and fifty dollars is only one month. The question asked for the whole year. Another mistake is multiplying only one group. If two shops each sell goods, add both shops' sales before you multiply by the price.
-
-Your turn. Now you try. A café employs three workers. Each works twenty-five hours a week at eight dollars fifty an hour. Calculate the café's total weekly pay. Pause here and work it out.
-
-Answer. First, the total quantity. Three workers each work twenty-five hours, so that is seventy-five hours a week. Now multiply by the rate. Seventy-five times eight dollars fifty is six hundred and thirty-seven dollars fifty a week. Remember the method: find the rate, find every quantity including the time period, then multiply. Now try the practice questions.
+Think of your school canteen. A man sells samosas. How much money comes in? Take the price of one samosa, and times it by how many he sells.
+In business, money from selling is called revenue. In the exam, you write: revenue equals price times quantity. Quantity just means how many. So if more people buy, the quantity goes up, and the revenue goes up too.
+Pay works the same way. A worker gets a set amount for each hour, or each day. Times that by the number of hours, or by the number of workers. The big word for all the pay is remuneration.
+Copy these. The rate means the amount for one thing. One battery, one hour, one worker.
+The mark scheme gives one mark for correctly substituting numbers into formula. Substituting means putting the numbers in. So even if your last sum goes wrong, a correct set-up can still win a mark.
+And the question tells you: show your working. Working means the sums you did on the way.
+Step one. Find the rate. That is the price of one item, or the pay for one hour.
+Step two. Find the quantity. Read carefully. Is it every month, for a whole year? Are there three factories? Count them all.
+Step three. Multiply, and write the sum down. Then write your answer with the money sign.
+Exam trap! Samsung had three factories, with one hundred and twenty-five, one hundred and forty, and two hundred and ten workers. Using just one factory is wrong. Add all three, then times by one hundred and twenty euros.
+Second trap. Do not grab the wrong money figure. In one question, six hundred pounds was the fixed cost, not the price. A fixed cost is a bill that stays the same.
+A real exam question, November twenty twenty-four, Paper one. Saha makes robots. The price of a battery pack is ninety dollars. In twenty twenty-three it sold five battery packs every month. Calculate the total revenue from the battery packs sold in twenty twenty-three. Two marks.
+Ninety dollars each, five a month. Five times ninety is four hundred and fifty. Is that all? No! That is one month. A year has twelve months, so times four hundred and fifty by twelve.
+So the total is five thousand four hundred dollars. Here is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! November twenty twenty-four, Paper two. Premier Inn employees earn fifteen pounds twenty-seven pence an hour for overtime. Overtime means extra hours. Calculate what an employee would earn for six hours of overtime. Two decimal places. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Fifteen point two seven, times six. That equals ninety-one pounds and sixty-two pence.
+Remember. Price or pay for one, times how many. And check the time: a month is not a year.

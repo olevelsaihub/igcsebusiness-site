@@ -1,11 +1,20 @@
-Idea. Think of a car factory. A robot arm paints every car door with exactly the same movement, all day and all night, without a break. That is robotics at work. Robotics means using robots, which are programmed machines, to carry out production tasks instead of people. Technology usually raises productivity: the output per worker. Ten workers making two hundred units is twenty each. With robots, four workers making four hundred units is one hundred each.
-
-Method. Robots bring four main gains. Fewer errors, because they repeat tasks identically. Faster output. Working twenty-four hours a day. And lower labour costs. Next, explain how the robot causes that gain, then end with the result for the business: better quality, higher productivity, lower cost per unit, or higher profit. When you are asked to judge, weigh the gains against the drawbacks: robots are expensive to buy and maintain, workers may lose their jobs, and robots are less flexible than people for one-off tasks. Which side is heavier depends on the business, so say why for that firm.
-
-Worked example. Here is a real exam question from Paper two in November 2024. Explain one reason why a business would use robotics in its production. It is worth three marks. Mark one is the reason. Using robots reduces mistakes in production. Mark two explains how. A robot is programmed to make exactly the same movement every time, and it does not get tired or bored like a person might. Mark three gives the result. Every product is made to the same standard, so quality is more consistent and fewer faulty items are thrown away. This explanation is by olevels.com, not an official mark scheme.
-
-Common mistake. A common mistake is saying robots are better or more efficient, without saying how, or what the result is. Another mistake is calling robots cheap. They can lower the cost of each unit over time, but they cost a lot to buy and maintain.
-
-Your turn. Now you try. A toy factory replaces hand painting with a robot arm that works day and night. Explain one benefit for the factory, then give one drawback. Pause and work it out.
-
-Answer. The robot works day and night without breaks, so more toys are painted each day. Higher output lowers the cost of each toy. One drawback: the robot arm is expensive to buy, and painters may lose their jobs. Remember the method: name one gain, explain how the robot causes it, then end with the result for the business. Now try the practice questions.
+Think of a man in a factory who puts the same screw into a phone, again and again, all day. He gets tired, and he may make a mistake.
+Now a machine arm does that job. It is called a robot. Using robots is called robotics. In the exam, you write: robots carry out manufacturing process with no human involvement.
+Manufacturing means making goods. A robot is given instructions, so it is called programmed. It does the same thing time after time. It does not need lunch or sleep. So it can keep working while everyone else has gone home.
+Copy these two chains. Chain one. Robots reduce production errors, so products are made with greater consistency and higher quality. Consistency means every one is the same.
+Chain two. Robots increase the number of goods produced, reducing the cost of production, leading to the possibility of greater profits.
+But remember, robots cost a lot to buy and look after, and some workers may lose their jobs. So a business must weigh the gain against the cost.
+Step one. Name one reason. Fewer errors, or more goods. Pick only one. One reason, fully explained, beats three reasons just named.
+Step two. Say how that happens. This means that.
+Step three. Say the result. Which leads to better quality, lower cost or more profit. If a business is named, use its own products.
+Exam trap! For an Explain question, a definition of robotics earns nothing.
+And a list of three reasons with no explaining gets only one mark.
+A real exam question, November twenty twenty-four, Paper two. Explain one reason why a business would use robotics in its production. Three marks.
+Pick errors. Robots repeat the job the same way, so fewer mistakes. That gives higher quality. Quality means how good the thing is. The other route, more goods and lower cost, would earn the marks too.
+Here is one route in the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! November twenty twenty-one, Paper two. Huawei is a business that makes products such as smartphones. Outline means give a point, then link it to this business. Outline one reason why Huawei would use robotics in the production of its products. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Huawei could use robots to produce its smartphones, because they are quicker and more accurate than employees. Accurate means they make very few mistakes.
+Another link the scheme shows. Robots do not need a break, and can work all day and all night. Twenty-four seven means twenty-four hours a day, seven days a week, so more phones can be made.
+Remember. One reason, then how, then the result. And use the product of the business you are given.

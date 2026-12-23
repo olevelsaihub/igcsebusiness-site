@@ -1,11 +1,20 @@
-Idea. Think about a fridge at home stuffed with food. Some of it goes off before anyone eats it. That is waste: wasted food, wasted space and wasted money. Lean production means making goods with as little waste as possible: waste of materials, time, space and money. Inventory, or stock, is the materials and finished goods a business holds.
-
-Method. Just-in-time, or JIT, means materials arrive, or goods are made, only when they are needed. Look at these example figures: a business using JIT holds far less stock. Kaizen means continuous improvement. All employees regularly suggest small changes to how work is done. It can improve quality and cut waste, but it depends on staff being willing to take part. To answer any lean question, name the lean idea, say which waste it removes, then chain it to lower costs, better quality or higher productivity. Use the case product if a business is named.
-
-Worked example. Here is a real exam question from Paper two in June 2025. Explain one reason why many manufacturing businesses use just-in-time. It is worth three marks. Mark one is the reason. JIT cuts the amount of inventory a manufacturer holds. Mark two links it. Materials arrive only when they are about to be used, so less warehouse space is needed, and fewer materials go out of date or get damaged. Mark three gives the result. Storage and waste costs fall, so overall costs fall and the business can make more profit. This explanation is by olevels.com, not an official mark scheme.
-
-Common mistake. A common mistake is mixing up the two methods. JIT is about stock arriving when needed. Kaizen is about continuous small improvements. Another mistake is saying JIT means fast production. It means receiving or making stock only when it is needed.
-
-Your turn. Now you try. At a bicycle factory, workers meet every Friday to suggest small changes, such as moving tools closer to the assembly line. Which lean method is this? Give one benefit and one risk. Pause and decide.
-
-Answer. It is Kaizen: continuous small improvements suggested by the workers. Moving tools closer saves time on every bicycle, so productivity rises and costs fall. The risk: it only works if staff are willing to take part. Remember the method: name the lean idea, say which waste it removes, then link it to lower costs or better quality for the business. Now try the practice questions.
+Think of a chai dhaba. If the owner buys a week of milk in one go, much of it goes bad. He paid for that milk, and now he pours it away. That is waste. Making things with as little waste as possible is called lean production.
+So he gets fresh milk each morning, only as much as he needs. Stock that is waiting to be used is called inventory. Getting it just when you need it is just-in-time, or JIT. Less milk sits in the shop, so less can spoil. But if the milk van is late, there is no chai.
+There is another lean idea. A tailor asks his workers every week, how can we do this a little better? Lots of small changes, again and again. This is Kaizen, a Japanese word. In the exam, you write: continuous improvement. Continuous means it never stops. Improvement means getting better.
+Copy these. JIT. Produces goods, or receives inventory, when needed, reducing the need to hold inventory.
+Kaizen. Continuous improvement. Employees are involved, and suggest ways. Employees means workers. Suggest means give ideas.
+Both can reduce waste and lower overall costs.
+Step one. Which idea is it? Just-in-time, or Kaizen? Stock arriving when needed is JIT. Workers making things better is Kaizen.
+Step two. Give one reason a business uses it.
+Step three. Say what that reduces, like stock, waste or damage. Reduce means make smaller.
+Step four. Finish with the result. This means that costs are lower, or quality is better.
+Exam trap! When it says explain one reason, saying what JIT means earns nothing.
+And a list of three reasons, with no explanation, gets one mark only.
+A real exam question, June twenty twenty-five, Paper two. Manufacturing means making goods, often in a factory. Think of a factory making cricket bats. Explain one reason why many manufacturing businesses use just-in-time. Three marks.
+Reason, less inventory is held. One mark. So? Less money goes on ordering too much. Two. A bat factory does not need to buy a whole year of wood at once. So overall costs may fall. Three.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-two, Paper two R. This one is about the other idea. Think about what the workers do. Explain one reason why many manufacturing businesses use Kaizen in their factories. Three marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Kaizen helps to cut waste, because workers understand how to use the machines better. That leads to lower costs for the business. A worker who knows the machine well spoils less wood.
+Remember. JIT is stock when needed. Kaizen is continuous improvement. Both fight waste. Always follow your point to costs or quality.

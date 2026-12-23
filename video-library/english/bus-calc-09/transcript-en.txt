@@ -1,11 +1,20 @@
-Idea. Imagine thirty students vote for their lunch. Twelve choose pizza, ten choose pasta and eight choose salad. What share of the class chose pizza? Divide the part by the total, then multiply by one hundred. Twelve divided by thirty is zero point four. Times one hundred gives forty per cent. Businesses use the same idea. Market share is one business's sales as a percentage of the total sales of all the businesses in the market.
-
-Method. Step one: find the part. Read the question carefully and pick the figure for the business or place it names. Here, we want Alpha. Step two: find the total. If it is not given, add up all the parts. Check they are in the same unit, here millions of pounds. Fifty plus thirty plus forty is one hundred and twenty. Step three: divide the part by the total and multiply by one hundred. Fifty divided by one hundred and twenty, times one hundred, is forty-one point six six recurring. Step four: round as asked, usually to two decimal places, giving forty-one point six seven per cent.
-
-Worked example. Here is a real question from Paper two R in June 2024. Calculate, to two decimal places, the percentage of Jimmy Choo shops in the UK. It is worth two marks. The figure shows the shops in each country. Canada has five, the UK has seven, Ireland has two and Australia has one. The UK is our part. Add all the parts. Five plus seven plus two plus one is fifteen shops. This earns the first mark. Now divide. Seven divided by fifteen, times one hundred, is forty-six point six six recurring. To two decimal places, that is forty-six point six seven per cent.
-
-Common mistake. A common mistake is dividing the wrong way round. Fifteen divided by seven gives over two hundred per cent. A share of a total can never be more than one hundred per cent. Another mistake is leaving out a part. Forgetting Australia gives a total of fourteen, and a wrong answer of fifty per cent.
-
-Your turn. Now you try. Three cafés sell coffee in a town. Weekly sales are four thousand dollars for Bean Box, two thousand five hundred for Cup Corner, and one thousand five hundred for Daily Brew. Calculate Cup Corner's market share to two decimal places. Pause here and work it out.
-
-Answer. First the total. Four thousand plus two thousand five hundred plus one thousand five hundred is eight thousand dollars. Cup Corner is the part. Two thousand five hundred divided by eight thousand, times one hundred, is thirty-one point two five per cent. Remember the method: find the part, find the total, then divide the part by the total and multiply by one hundred. Now try the practice questions for this type.
+Think of the shops in your bazaar. All of them together sell bread. How big a piece of all that selling belongs to one shop? That piece is its share.
+We show a share as a percentage. Percentage means how many out of every hundred. The one thing you want is the part. Everything together is the total.
+So, if you know the part and the total, you can find any share. You do three small jobs. Divide the part by the total. Then times by one hundred. In the exam, you write the part, a slash, the total, and then times one hundred.
+Copy these. The first mark is for substituting numbers into formula. Substituting means putting the real numbers into the sum.
+The second mark is for the right answer. And if your answer is correct, with no working at all, the scheme still gives full marks. But show it anyway.
+Step one. Find the part. Read which shop, or which country, the question names.
+Step two. Find the total. If it is not given, add up every part.
+Step three. Divide part by total, and times by one hundred.
+Step four. Round to the decimal places the question asks for. Two decimal places means two numbers after the dot. Then add the percent sign.
+Exam trap! Do not turn the sum upside down. The total always goes underneath.
+Second trap. If the total is not printed, do not guess it, and do not leave one number out. Add them all.
+A real exam question, June twenty twenty-four, Paper two R. A figure shows the number of Jimmy Choo shops. Canada five, U K seven, Ireland two, Australia one. Calculate, to two decimal places, the percentage of shops in the U K. Two marks.
+The part is the U K, seven. The total is not given, so add. One plus two plus five plus seven equals fifteen.
+Now seven over fifteen, times one hundred. That gives forty-six point six seven percent.
+Here is the mark scheme. One mark for the numbers in the formula, and one for the answer.
+Take a moment... and read the mark scheme.
+Your turn! June twenty nineteen, Paper two R. Beximco is a big business that owns a clothing brand called Yellow. Beximco's total revenue was one hundred and forty-seven point five million pounds. Revenue means money from sales. Yellow's was ten point six eight million. What percentage came from Yellow, to two decimal places?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. The total is already given. So ten point six eight over one hundred and forty-seven point five, times one hundred. That equals seven point two four percent.
+Remember. Part over total, times one hundred. And if the total is missing, add it up first.

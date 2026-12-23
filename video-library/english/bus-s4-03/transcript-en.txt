@@ -1,11 +1,19 @@
-Idea. Imagine a juice bar is thinking of selling a new mango smoothie. Before it spends money, it asks fifty customers what they think. Forty of the fifty say they would buy it. Information in the form of numbers like this is called quantitative data. It is easy to compare and put into a chart, but it does not tell you why. Some customers also say: it tastes too sweet. Information about opinions, feelings and reasons is called qualitative data. It gives deeper reasons, but it is harder to analyse.
-
-Method. Step one: identify the data type. Step two: say what it tells this business. Step three: link it to a decision, such as changing the price, changing the product or targeting a new group. Social media is one way to collect data. Polls, comments, likes and reviews give a business data quickly and cheaply, from huge numbers of people. Step four: ask how trustworthy the data is. A small or biased sample, dishonest answers, or data that is out of date are all unreliable, and can lead to poor decisions.
-
-Worked example. Here is a real question from Paper two in November 2023. Analyse the benefits to Kraft Heinz of using social media to collect market research data. It is worth six marks: aim for two points, each applied to Kraft Heinz with a chain. First pull out the case facts. Kraft Heinz is a global food business. It has launched a new tomato sauce and changed its Mac and Cheese recipe. Point one. Social media reaches huge numbers of people in many countries. A poll on the new sauce gives data within days, and more cheaply than a survey in each country. So Kraft Heinz can decide early to make more, change it, or withdraw it. Point two. Customers explain in their own words what they think of the new recipe. This qualitative data shows why they like or dislike the taste. Kraft Heinz can adjust the recipe, which protects sales and the brand.
-
-Common mistake. Mistake one: swapping the definitions. Opinions are qualitative. Numbers are quantitative. Mistake two: writing about social media as advertising. This question is about collecting research data, not promoting the product.
-
-Your turn. Now you try. A cinema asks one hundred visitors to score its new seats out of ten, and also asks what they would improve. Which answers are quantitative, and which are qualitative? Give one way the cinema could use the qualitative data. Pause and decide.
-
-Answer. The scores out of ten are numbers, so they are quantitative. The suggestions for improvement are opinions and reasons, so they are qualitative. For example, if many visitors say the seats are too close together, the cinema knows why some scores are low. It can add more legroom, so visitors are happier and come back. Remember the method: name the data type, say what it tells the business, then link it to a decision, and check it is reliable. Now try the practice questions.
+The school canteen wants to know what you like. So it asks the class. What it finds out is called data. Data just means facts that have been collected. Collecting facts about customers is market research. The market means all the people who might buy. Research means finding out.
+Count how many children want samosas, and you get a number. In the exam, this is quantitative data: data that is measured by value and expressed as numbers. Expressed just means shown.
+Ask why they like samosas, and you get feelings and reasons. That is qualitative data. You write: data relating to attitudes, beliefs and intentions. An attitude is how you feel. An intention is what you plan to do. A belief is what you think is true. So one child may say, I believe the samosas here are fresh.
+Copy these. Data must be reliable. That means you can trust it. If you ask only your two best friends, you cannot trust it. They like what you like. Ask many different customers, and the answer is better for making a choice.
+And social media, like the pages people use on their phones, can collect global data quickly. Global means from all around the world. A business can ask a question there, and read the replies quickly.
+Step one. Is it numbers, or feelings? Numbers, quantitative. Feelings, qualitative.
+Step two. Say what the data could tell this business. Think about a choice the owner has to make, like what price to charge.
+Step three. Link it to a choice the business can make. Use, which could lead to.
+For an outline, two marks, the two points must be linked, and fit the business.
+Exam trap! Do not swap the two words. Quantitative is like quantity, which means how many. Qualitative is like quality, what something is like.
+Second trap. A use of data that never mentions the business. Two marks need linked points, with the business in them.
+A real exam question, June twenty twenty-five, Paper one. Four Fitness is a business with two gyms in Italy. Outline one way quantitative research data might help Four Fitness to improve its marketing mix. Two marks.
+Marketing mix means product, price, place and promotion. Quantitative means numbers. So ask: how much would people pay? Then change the price. A lower price could bring in new members. Members are the people who join the gym.
+The mark scheme does just that.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-five, Paper two R. Define the term qualitative data. One mark.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Data relating to attitudes, beliefs and intentions. So it is about what people think and feel, not a count.
+Remember. Numbers are quantitative. Feelings are qualitative. And link the data to what the business can do.

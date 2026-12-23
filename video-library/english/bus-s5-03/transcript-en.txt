@@ -1,11 +1,27 @@
-Idea. Think of three things to eat. A wedding cake made to one couple's design. A tray of cheese sandwiches, then a tray of egg sandwiches. And millions of identical chocolate bars. Each is made in a different way. Job production makes one complete item at a time, often to a customer's own design. Batch production makes a set number of identical items, then changes the equipment for the next batch. Flow production moves identical items continuously along a production line, in huge numbers.
-
-Method. Step one: ask two questions. How many items are needed? And how much variety do customers want? Few and unique suggests job. Some variety at medium numbers suggests batch. Huge numbers of the same suggests flow. Each method has a strength and a weakness. Job gives unique products and motivated, skilled workers, but it is slow and costly per item. Batch gives some variety at a moderate cost, but time is lost changing equipment. Flow gives very low cost per unit, but it is expensive to set up, inflexible, and the work can be boring. Step three: use the case. Name the business's product and customers. For an Explain question, give one reason, then two linked steps. Never open with a definition.
-
-Worked example. Here is a real exam question from Paper two in June 2021. Explain one reason why a business would use batch production. It is worth three marks. Mark one is the reason. The business sells many versions of a product, such as different sizes or colours, but does not need huge numbers of any one version. Mark two links it. After one batch is finished, the equipment is reset to make the next size or colour. Mark three gives the result. Customers get plenty of choice, without the high cost per item of making every product one at a time. This explanation is by olevels.com, not an official mark scheme.
-
-Common mistake. A common mistake is describing batch as many items made at once. That misses the key idea: switching between different products. Another mistake is thinking job production is fast or cheap. It is slow and costly per item, because each one is made separately.
-
-Your turn. Now you try. A juice company makes five thousand bottles of orange juice, cleans the machines, then makes five thousand bottles of mango juice. Which production method is this? Give one drawback. Pause and decide.
-
-Answer. It is batch production: a set number of one flavour, then a switch to the next. A drawback: no juice is made while the machines are cleaned, so time is lost and the cost of each bottle rises. Remember the method: ask how many and how much variety, choose the method, then link it to one effect for the business in the question. Now try the practice questions.
+Production means making things. There are three ways. First, think of a tailor stitching one wedding suit, just for one man. He finishes it, then starts the next. That is job production.
+Second, think of a baker. A tray of plain buns, all the same. Then he cleans the tray and makes a tray of cream buns. A group made together is a batch.
+Third, think of a factory making thousands of the same phone. They move along a production line without stopping. That is flow production.
+So ask two questions. How many are needed? And does each buyer want something different? One special thing means job. Groups of different kinds mean batch. Huge numbers of one kind mean flow.
+Copy the job meaning. The one-off production of a customised product. One-off means made once. Customised means made the way one buyer wants.
+Batch suits a wide range of products, made in smaller numbers. You can change the product easily.
+Flow can lower unit costs. A unit cost is the cost of making one item. But the goods are standardised, which means all the same, so it is inflexible, hard to change.
+Monotonous means boring, the same job again and again.
+Step one. Which method is named?
+Step two. For a define question, write the meaning. For an explain question, give one reason.
+Step three. Say what the business can do because of it.
+Step four. Say the effect on cost, or on customers.
+For a long question, compare two methods, give a weak point of each, then choose one and say why.
+Here is an example. A school needs shirts in three sizes. The maker sews all the small ones, then all the medium ones, then all the large ones. That is batch.
+Exam trap! In an explain question, the meaning on its own gets no marks.
+And job production is not quick or cheap. It takes time and skill. Do not say it is fast.
+Flow has a trap too. It is not good for special orders, because every item comes out the same.
+A real exam question, June twenty twenty-one, Paper two. Explain one reason why a business would use batch production. Three marks.
+Reason: many kinds of product, a small number of each. So it can change the colour or size. And it does not cost too much.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-five, Paper one. Define the term job production. Define means say exactly what it means. One mark.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. The one-off production of a customised product to meet a customer's specific needs. Specific means their own exact ones.
+Remember. Job is one special item. Batch is a group, then change. Flow is the same thing, again and again.
+Did you say made once, and made for one buyer? Those two ideas show you know what job production means. Simply writing, making a job, explains nothing.
+A wedding cake made for one family is a good picture to keep in your mind. It is made to their own design, and finished before the next cake begins.

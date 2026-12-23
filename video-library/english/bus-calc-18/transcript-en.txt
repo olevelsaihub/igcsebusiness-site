@@ -1,11 +1,20 @@
-Idea. Imagine you owe a friend twenty dollars today. You have fifteen dollars in cash, plus a box of old comics worth fifteen dollars. On paper you have thirty dollars. But the comics are not cash until someone buys them. For a business, the box of comics is its inventory: the goods it holds to sell. Inventory may take time to sell, so it is not counted as quick cash. The acid test ratio is a stricter test than the current ratio. It asks: can the business pay its short-term debts without selling any inventory?
-
-Method. The formula is current assets minus inventory, all divided by current liabilities. The brackets matter. Subtract first, then divide. Step one, take inventory away from current assets. Step two, divide the answer by current liabilities. Step three, round as asked and write it against one. An answer below one means the business has less than one unit of quick assets for every unit it owes in the short term.
-
-Worked example. Here is a real question from Paper one, November twenty twenty-four, about Saha, a business that makes robots. Its figure gives current assets of twelve million lira, inventory of four million, and current liabilities of seven million. Calculate the acid test ratio to two decimal places. It is worth two marks. First, take inventory away from current assets. Twelve minus four is eight. Now divide by current liabilities. Eight divided by seven is one point one four two and more. To two decimal places, one point one four, or one point one four to one.
-
-Common mistake. The most common mistake is forgetting to take inventory away. Twelve divided by seven gives one point seven one, which is the current ratio, not the acid test. Another mistake is dividing before subtracting. If you divide four by seven first and take that from twelve, you get eleven point four three, which makes no sense. Do the bracket first.
-
-Your turn. Now you try. A shoe shop has current assets of forty-five thousand dollars, including inventory of twenty thousand dollars. Its current liabilities are thirty thousand dollars. Calculate its acid test ratio to two decimal places. Pause here and work it out.
-
-Answer. Forty-five thousand minus twenty thousand is twenty-five thousand. Twenty-five thousand divided by thirty thousand is zero point eight three three and more. So the answer is zero point eight three to one. That is below one, so without selling shoes, the shop could not cover its short-term debts. Remember the method: take inventory away from current assets, divide by current liabilities, then round and write it against one. Now try the practice questions for this type.
+Your uncle's shop must pay a bill soon. What does he have? Money in the drawer, and boxes of goods on the shelf. Can the boxes pay the bill today? No. First somebody has to buy them.
+So we do a strict test. We take the goods away, and see if the rest can cover the bills. In the exam, goods waiting to be sold are called inventory.
+Things the business owns that are money, or will soon be money, are current assets. Bills it must pay soon are current liabilities. This is the acid test ratio. A ratio is one number compared with another. It tells the owner if the shop can pay what it owes without selling its goods first.
+Copy the sum. Current assets take away inventory. Then divide all of that by current liabilities.
+One mark is for substituting numbers into the formula. Substituting means putting the real numbers in. The other is for the answer, and a correct answer alone gets both.
+Step one. Take inventory away from current assets.
+Step two. Divide your answer by current liabilities.
+Step three. Round to two decimal places. That means two numbers after the dot.
+There is no percent sign. A ratio is just the number, compared with one. So one point five means one and a half in quick money for every one that is owed.
+Exam trap! If you forget to take inventory away, you have done a different ratio, the current ratio. Using the figures in our question, that looks like twelve over seven.
+Take away first, then divide. With the same figures, four comes off the twelve first, so eight over seven is right.
+A real exam question, November twenty twenty-four, Paper one. Saha is a robot business. Its figures are in Turkish lira, in millions. Current assets twelve. Inventory four. Current liabilities seven. Calculate, to two decimal places, the acid test ratio for Saha. Two marks.
+First, take inventory away. Twelve take away four equals eight.
+Then eight divided by seven. Rounded, that is one point one four.
+Here is the mark scheme. Both marks for one point one four, or a mark for the working.
+Take a moment... and read the mark scheme.
+Your turn! November twenty twenty, Paper two R. H R M W makes sports goods in India. Figures are in thousands of rupees. Current assets sixty-four thousand six hundred and fifty. Inventory forty-two thousand four hundred and fifty. Current liabilities fifty-four thousand five hundred and fifty. What is the acid test ratio?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Take the inventory away, and you have twenty-two thousand two hundred. Divide by fifty-four thousand five hundred and fifty. That gives nought point four one.
+Remember. Inventory comes out first. Then divide by current liabilities.

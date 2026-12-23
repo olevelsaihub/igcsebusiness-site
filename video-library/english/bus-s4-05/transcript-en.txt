@@ -1,11 +1,19 @@
-Idea. Think of a café menu. Some items sell every single day. Some are new and still finding fans. Some hardly ever sell. All the products a business sells are called its product portfolio. The Boston matrix sorts these products using two measures. Market growth: is the market getting bigger? And market share: how much of that market does the product have? Growth runs up the side, and share runs along the bottom, with high share on the left.
-
-Method. Step one: place the product by asking two questions. Is market growth high or low? Is market share high or low? Step two: name the category and its decision. High growth and high share makes a star. Stars are usually worth investing in. Low growth but high share makes a cash cow. It brings in steady profit, which can fund other products. High growth but low share makes a question mark, sometimes called a problem child. Its future is uncertain. It may need investment to succeed, or it may be dropped. Low growth and low share makes a dog. Dogs are often dropped or replaced. Step three: link the decision to the whole portfolio. Profit from cash cows funds stars, question marks and new products, so the range stays balanced across several categories.
-
-Worked example. Here is a real question from Paper one in June 2022. Explain one benefit to a business of using the Boston matrix. It is worth three marks: one benefit, then two linked steps. Mark one is the benefit. The Boston matrix helps a business keep a balanced product portfolio. Mark two shows what the matrix reveals. Managers can see if they rely too heavily on a few cash cows, with too few stars or question marks coming through. Mark three gives the action and result. The business uses cash cow profit to launch new products before older ones fall away, so its income stays steady.
-
-Common mistake. Mistake one: swapping the stars and cash cows. Both have high market share. The difference is growth: stars are in growing markets, cash cows are not. Mistake two: thinking the matrix shows profit directly. It measures market share and market growth.
-
-Your turn. Now you try. A games company has a football game with a large share of a market that has stopped growing. Where does it go on the Boston matrix, and what should the company do with it? Pause and decide.
-
-Answer. Low growth and high share make it a cash cow. The company should keep selling it and use its steady profit to develop new games, perhaps for faster-growing markets. Remember the method: ask about growth, ask about share, then name the category and its decision. Now try the practice questions.
+A school canteen sells samosas, juice, biscuits and new wraps. All the things a business sells are its product portfolio. But which ones are doing well, and which are not?
+The Boston matrix sorts them with two questions. Is the market growing, meaning are more people buying this kind of thing? And how big is our share, meaning our slice of those sales?
+Four boxes. A star, growing market, big share. A question mark, growing market, small share. A cash cow, slow market, big share. A dog, slow market, small share. The cash cow is like a good milk cow. It keeps giving money, without needing much.
+Copy these. The matrix helps a business balance its product portfolio. Balance means not too many of one kind. If every product is old, sales may soon fall together.
+It shows if they have too many similar products, and when they need to introduce a new product.
+And a cash cow generates a steady flow of income. Steady means money that keeps coming, month after month.
+Step one. Name one benefit, or one way to use it, as the question asks.
+Step two. Say what it shows the business. This means that.
+Step three. Say what the business then does. Which leads to. If the question names a business, use its real products. For a toy shop, say toys. For a cafe, say the food on its menu.
+Exam trap! Do not swap the star and the cash cow. Both have a big share, but only the star's market is growing fast.
+And when a business is named, a way with no link to it is not accepted.
+A real exam question, June twenty twenty-two, Paper one. Explain one benefit to a business of using the Boston Matrix. Three marks.
+Benefit, it balances the range. It shows if there are too many similar ones. So the business knows when to bring in something new. Benefit, what it shows, what the business can do next. That is three links, for three marks.
+Here is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-four, Paper one R. Cafe Pinch is a small cafe in Berlin. It is known for its filled Ciabattas, which are a kind of bread roll. State one way Cafe Pinch could use the Boston matrix to review its product portfolio. One mark.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. It could find which of its Ciabattas are dog products, and take them off the menu. See how it names the food and the action.
+Remember. Growth and share give four boxes. And the matrix is for deciding what to do with each product.

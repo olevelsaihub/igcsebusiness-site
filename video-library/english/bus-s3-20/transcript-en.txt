@@ -1,11 +1,20 @@
-Idea. A small bakery pays six hundred dollars rent each month, however many cakes it sells. On a break-even chart, this fixed cost is a flat line. Each cake also needs two dollars of ingredients. Add these variable costs to the rent and you get total costs, a line that starts at six hundred and rises. Each cake sells for five dollars. Total revenue starts at zero, because no sales means no money in. Where total revenue crosses total costs is break-even: two hundred cakes. Below it, the bakery makes a loss. Above it, a profit.
-
-Method. Some questions ask what happens when something changes. Higher fixed costs or higher variable costs raise break-even. A higher selling price lowers it. Break-even is useful. It shows how many units must be sold, lets managers ask what if questions, and supports a loan application. But it has limits. It assumes everything made is sold, that costs and revenue rise in straight lines, and its figures are only predictions.
-
-Worked example. Here is a real question from November 2025, Paper two. Explain one limitation of a break-even chart. It is worth three marks: one limitation, then two linked steps. Mark one: the limitation. A break-even chart assumes every unit made is sold. Mark two: why that is unrealistic. Samsung may not sell all its televisions, for example if a rival launches a cheaper model. Mark three: the consequence. Real revenue is lower than the chart shows, so Samsung may need more sales to break even and could plan output on figures that are too optimistic.
-
-Common mistake. A common mistake is putting break-even where revenue meets the fixed cost line. Break-even is where revenue meets total costs. Another is getting the direction wrong. A higher price does not raise break-even. It lowers it.
-
-Your turn. Now you try. A bike repair shop has fixed costs of one thousand two hundred dollars a month and spends eight dollars on parts per repair. It raises its price from twenty to twenty-five dollars. Does break-even rise or fall? Pause and decide.
-
-Answer. Break-even falls. Before, each repair contributes twelve dollars, so it needs one hundred repairs. After, each contributes seventeen dollars, so seventy point six, rounded up to seventy-one repairs. For Explain and Analyse answers, name the use or the limit, link it to the business, then say how it affects its decision. Now try the practice questions.
+A boy sells lemonade at a school fair. First he pays for his table. That cost stays the same however many cups he sells. It is called fixed costs.
+Lemons and sugar for each cup are variable costs. They grow with every cup. Fixed and variable together are total costs. The money from selling is total revenue.
+Now picture a graph. Going along is how many cups. Going up is money. One line shows costs. It starts high, because of the table. Another line shows revenue. It starts at nothing and climbs faster. This picture is called a break-even chart.
+See where they cross? That is the break-even point. In the exam, you write: when total costs and total revenue are the same.
+Copy these. Why is the chart useful? A business can see when it is moving into profit, and can ask what if questions, like, what if we change the price?
+But it has limits. It assumes all the goods are sold. It draws costs and revenue as a straight line. And it is based on predictions, which means guesses about the future. The real day may be rainy, and nobody wants lemonade.
+For a three mark Explain, step one, name one limitation. A limitation is something it cannot do well.
+Step two. Say what could go wrong because of it. This means that.
+Step three. Say what that leads to for the business, such as lost money or wasted stock. Write it as one joined sentence, so the examiner can follow each link.
+Exam trap! Do not explain what break-even means first. No marks are awarded for a definition here.
+And for which way the point moves, remember. Higher costs push it up. A higher selling price pulls it down.
+A real exam question, November twenty twenty-five, Paper two. Explain one limitation of a break-even chart. Three marks.
+The chart uses guesses. So the forecast may be wrong. Then the business may buy things it cannot use. Resources means the things it uses, like money, materials and workers' time.
+Here is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! November twenty twenty-four, Paper one. Which one of the following would increase the break-even point? A, lower fixed costs. B, higher variable costs. C, a higher selling price. D, lower total costs. One mark.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. B, an increase in the variable costs. Each cup costs more to make, so he keeps less from each one, and must sell more.
+The other three would all lower the break-even point, so they are wrong.
+Remember. Break-even is where total costs meet total revenue. And the chart is only as good as its predictions.

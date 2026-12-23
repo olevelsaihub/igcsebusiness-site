@@ -1,11 +1,19 @@
-Idea. Imagine a market stall that sells phone cases. In one week, customers pay it one hundred dollars. The cases it sold cost the stall sixty dollars to buy. Gross profit is revenue minus cost of sales. One hundred minus sixty is forty dollars. The gross profit margin shows gross profit as a percentage of revenue. Forty divided by one hundred, times one hundred, is forty per cent. The stall keeps forty cents of gross profit from every dollar of sales.
-
-Method. Step one: find gross profit. If it is not given, work it out as revenue minus cost of sales. Step two: find revenue for the same business, in the same column. Step three: divide gross profit by revenue, then multiply by one hundred. Gross profit goes on top. Revenue goes underneath. Step four: round as the question asks, usually to two decimal places, and add the per cent sign. Look at the third decimal place to decide whether to round up.
-
-Worked example. Here is a real exam question from June 2022, Paper one R. Calculate, to two decimal places, the gross profit margin. It is worth two marks. Figure two shows sales revenue of nineteen thousand two hundred and twenty euros, cost of sales of fourteen thousand seven hundred and twenty, and gross profit of four thousand five hundred. Four thousand five hundred divided by nineteen thousand two hundred and twenty, times one hundred, is twenty-three point four one three. To two decimal places, twenty-three point four one per cent.
-
-Common mistake. A common mistake is dividing by cost of sales instead of revenue. Margin is always measured against revenue. Another is turning the formula upside down. A margin cannot be over one hundred per cent, so an answer like four hundred and twenty-seven per cent is a warning sign.
-
-Your turn. Now you try. A bookshop has sales revenue of forty-five thousand dollars and cost of sales of twenty-eight thousand six hundred dollars. Calculate its gross profit margin to two decimal places. Pause here and work it out.
-
-Answer. First, gross profit. Forty-five thousand minus twenty-eight thousand six hundred is sixteen thousand four hundred dollars. Then sixteen thousand four hundred divided by forty-five thousand, times one hundred, is thirty-six point four four four. To two decimal places, thirty-six point four four per cent. Remember the method: find gross profit, divide by revenue and multiply by one hundred, then round and add the per cent sign. Now try the practice questions.
+Think of a shopkeeper in the bazaar. She sells a school bag for one hundred rupees. She bought that bag for sixty rupees. So forty rupees stay with her. That is her gross profit. It is the money left after paying for the goods, before other bills like rent.
+Now ask, out of every hundred rupees of sales, how many stay? Forty out of a hundred. We call that the gross profit margin. It is a percentage, which means parts out of a hundred.
+In the exam, you get a small table. Revenue means all the money from sales. Cost of sales means what the sold goods cost. Gross profit is what is left. Check it yourself. Ninety thousand five hundred, take away sixty-two thousand, leaves twenty-eight thousand five hundred.
+Copy this one line. Gross profit divided by revenue, times one hundred.
+For the table you just saw, the mark scheme writes it like this. Twenty-eight thousand five hundred, over ninety thousand five hundred, times one hundred. That equals thirty-one point four nine.
+Step one. Find gross profit. Always read the labels in the table carefully, so you pick the right row. If it is not there, take cost of sales away from revenue.
+Step two. Divide it by revenue, and multiply by one hundred. Write this line down, because it earns a mark.
+Step three. Round to two decimal places. That means two digits after the dot.
+Step four. Add the percent sign.
+Exam trap! Do not divide by cost of sales. The bottom number is always revenue, the big total from sales. The word margin is asking, how much of the sales money stays.
+And do not stop halfway. If your screen shows zero point something, you forgot to multiply by one hundred.
+A real exam question, June twenty twenty-two, Paper one R. This is a table from a business called Can Culleretes. Sales revenue, cost of sales, and gross profit. Calculate, to two decimal places, the gross profit margin. Two marks.
+Gross profit is already given, four thousand five hundred. Divide by sales revenue, nineteen thousand two hundred and twenty. Times one hundred. Twenty-three point four one percent. Your calculator shows more digits, so round it to two.
+That is the mark scheme. One mark for the numbers in the formula, and the second for the answer. So write the working line, even if you feel sure.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-five, Paper one. This table comes from Four Fitness, a gym business. Calculate, to two decimal places, the gross profit margin. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Gross profit on top, one hundred and thirteen thousand three hundred and sixty-two. Revenue underneath, one hundred and sixty-eight thousand. Times one hundred. Sixty-seven point four eight percent.
+Remember. Gross profit divided by revenue, times one hundred. Show the line, then round to two decimal places. That small line of working can save you a mark.

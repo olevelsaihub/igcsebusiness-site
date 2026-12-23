@@ -1,11 +1,20 @@
-Idea. Imagine baking one cake. You heat the whole oven and buy a full bag of flour, just for that one cake. Bake ten cakes at once and those costs are shared, so each cake costs less. The cost of making one item is the average cost, or unit cost. It is total cost divided by the number of units. Two hundred units costing one thousand dollars is five dollars each. One thousand units costing three thousand dollars is three dollars each. Look at these example figures. When a business grows and its average cost per unit falls, that is economies of scale. If it grows too big and average cost starts to rise again, that is diseconomies of scale.
-
-Method. Step one: decide the direction. Average cost falling as the firm grows means economies of scale. Average cost rising means diseconomies. Mixing them up loses the mark. Internal economies come from inside the firm, such as buying materials in bulk at a discount, or borrowing more cheaply. External economies come from outside, such as a whole industry growing in one area, so skilled workers and suppliers are close by. Diseconomies have three common causes. Poor communication across many layers or countries. Slow decisions and paperwork, called bureaucracy. And workers who feel unimportant and lose motivation. For an Explain question, give one cause, then two linked steps that end in higher or lower cost per unit. Do not list several causes.
-
-Worked example. Here is a real exam question from Paper two in June 2023. Explain one reason why diseconomies of scale may occur. It is worth three marks: one reason, then two linked steps. Mark one is the reason. The business becomes so large that each worker feels like a tiny, unimportant part of it. Mark two links it. Managers are far away and rarely notice their work, so the workers lose motivation and stop making extra effort. Mark three gives the result. They work more slowly and make more mistakes, so output per worker falls and the average cost of each unit rises. This explanation is by olevels.com, not an official mark scheme.
-
-Common mistake. The biggest mistake is saying diseconomies mean total costs rise. Every growing firm has higher total costs. The idea is about the average cost of each unit. Another mistake is listing causes, such as communication, motivation and bureaucracy, without explaining any. That earns only one mark.
-
-Your turn. Now you try. A chain of pharmacies grows from five shops to fifty. It now buys medicines in huge orders and gets a discount. Is this an economy or a diseconomy of scale, and is it internal or external? Pause and decide.
-
-Answer. It is an internal economy of scale, called a purchasing economy. The discount comes from the firm's own bigger orders, so each box of medicine costs less, and average cost per unit falls. Remember the method: decide whether cost per unit falls or rises, name the cause, then link it step by step to average cost. Now try the practice questions.
+Think of a cricket bat factory in Sialkot. It buys wood. When it makes only a few bats, each bit of wood costs a lot. When it makes many, it buys a truck full, and gets a cheaper price.
+The cost of making one bat is the average cost. Total cost, divided by how many are made. So it is the cost of each single bat. When it falls as the business grows, that is economies of scale.
+Output just means how much is made. But grow too big, and things go wrong. People cannot talk to each other easily. Workers feel forgotten. Think of a school with thousands of children. A message from the head can easily get lost.
+Then the cost of each item goes up. That is diseconomies of scale: an increase in average cost per units.
+Copy the causes. The business may become too large. Then it demotivates employees. Demotivates means they stop wanting to work hard.
+That gives falling productivity levels. Productivity means how much each worker makes.
+Or there is more bureaucracy, which means lots of forms and rules. So decision making is slower, and communication could become difficult.
+Step one. Costs falling, or costs rising? Pick the right word.
+Step two. For Define, write one sentence with average cost, and growth or output. One mark needs no story, just the meaning.
+Step three. For Explain, give one cause, then two linked steps. Join them with which then, and resulting in. Do not start a second cause. Stay with the first one and push it further.
+Exam trap one! Do not write that total costs rise. Every growing business spends more in total. It is the cost of each one that matters.
+Exam trap two! In Explain, the scheme says: no marks are awarded for a definition. And three reasons with no explaining get only one mark.
+A real exam question, June twenty twenty-three, Paper two. It follows a case about IKEA, a furniture retailer, a business that sells to the public. Explain one reason why diseconomies of scale may occur. Three marks.
+Cause: the business gets too large. So what? Workers lose interest. And so? Each one makes less.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-five, Paper one. It follows a case about Four Fitness, which has two gyms in Italy. Define the term economies of scale. One mark.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. A fall in average costs as output increases. You need both halves: the cost of each one falls, and the amount made goes up. Like the bat factory buying a truck full of wood.
+Remember. Economies, average costs fall. Diseconomies, average costs rise.

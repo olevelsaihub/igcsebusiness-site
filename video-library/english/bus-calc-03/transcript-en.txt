@@ -1,11 +1,24 @@
-Idea. Imagine you make friendship bracelets. You rent a market table for twenty dollars, whatever you make. Each bracelet uses one dollar of thread. If you make thirty bracelets, the thread costs thirty times one dollar, which is thirty dollars. Add the twenty dollars rent, and your total cost is fifty dollars. On a graph, the fixed cost is a flat line at twenty dollars. Total cost starts at twenty and climbs one dollar for every bracelet, reaching fifty dollars at thirty bracelets.
-
-Method. Step one, pick out three figures: the fixed cost, the variable cost per unit, and the number of units. Tables often include a selling price too. The selling price is not a cost, so leave it out. Step two, multiply the variable cost per unit by the number of units. Step three, add the fixed cost. Step four, write the currency, and check the time period matches.
-
-Worked example. Here is a real question from Paper one in June 2022, about a toy shop in Singapore. Calculate the total cost of making one hundred and sixty wooden toy carts. It is worth two marks. From the table, fixed costs are five hundred and fifty-five Singapore dollars thirty-one. The variable cost is ninety-three cents per cart. Output is one hundred and sixty carts. Total variable cost is zero point nine three times one hundred and sixty, which is one hundred and forty-eight dollars eighty. Add the fixed costs: five hundred and fifty-five dollars thirty-one plus one hundred and forty-eight dollars eighty is seven hundred and four Singapore dollars eleven.
-
-Common mistake. A common mistake is adding the fixed cost to the cost of only one cart. That gives five hundred and fifty-six Singapore dollars twenty-four. You must multiply by all one hundred and sixty carts first. Another mistake is forgetting the fixed cost completely, or using the selling price instead of the variable cost. Total cost needs both kinds of cost, and no price.
-
-Your turn. Now you try. A bakery has fixed costs of three hundred dollars a week. Each loaf costs eighty cents to make and sells for two dollars fifty. It makes four hundred and fifty loaves a week. Calculate its total weekly cost. Pause here and work it out.
-
-Answer. Leave out the selling price. Variable cost is zero point eight zero times four hundred and fifty, which is three hundred and sixty dollars. Now add the fixed cost. Three hundred plus three hundred and sixty is six hundred and sixty dollars a week. Remember the method: pick out the three figures, multiply the cost per unit by the units, then add the fixed cost. Now try the practice questions.
+Think of a chai dhaba by the road. The owner pays rent for the shop. He pays the same rent if he sells many cups, or no cups at all. That is a fixed cost. A cost means money the business must pay.
+But every cup of chai needs milk, sugar and tea leaves. More cups, more money spent. That is a variable cost. Variable means it changes. A unit means one thing, like one cup.
+Put the two together and you have the total cost. In the exam, you write: total fixed costs and variable costs.
+Copy these. Fixed costs do not change when you make more. Like rent.
+Variable costs per unit are paid again for every single item. Output means how many items you make.
+And the sum. Variable cost per unit, times output... then add the fixed costs.
+Think of a school canteen. The rent of the canteen stays the same every month. But the bread for each sandwich is paid again, every time one is made.
+Step one. Find the three numbers. Fixed cost, variable cost per unit, and how many units.
+Step two. Multiply the variable cost per unit by the number of units.
+Step three. Add the fixed cost, once only.
+Step four. Write the answer with its money unit, and show your working.
+Keep the same time in every number. If the fixed cost is for one month, count the units made in one month too.
+Exam trap! Do not add the fixed cost to the variable cost of only one unit. That forgets all the other units.
+Another trap. A table may show the selling price. That is what customers pay, not a cost. Leave it out. Multiply first, then add.
+In a multiple-choice question, the wrong letters are built from these mistakes. So work the sum out yourself first, then look for your number.
+A real exam question, June twenty twenty-two, Paper one. The Better Toy Store has a figure about one hundred and sixty wooden toy carts. Variable costs per unit, zero point nine three. Fixed costs, five hundred and fifty-five point three one. Calculate the total costs. Two marks.
+Multiply first. Zero point nine three, times one hundred and sixty, is one hundred and forty-eight point eight. Now add the fixed costs.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-four, Paper two. Jewellery For You makes two hundred and forty items a month. Read the table. Which is the total monthly cost? One mark.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. B. Two hundred and forty times twelve is two thousand eight hundred and eighty. Add six hundred, and you get three thousand four hundred and eighty euros.
+Remember. Multiply the variable cost by the units first. Then add the fixed costs, and leave the price out.
+If you made only the sum for one item, or used the price, go back to the three numbers. Which of them change when you make more? Which stay the same? Then try it once more in your head.

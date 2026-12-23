@@ -1,11 +1,22 @@
-Idea. Imagine you have thirty dollars in your pocket, and you owe a friend twenty dollars by Friday. Can you pay? Yes, with some to spare. Divide what you have by what you owe. Thirty divided by twenty is one point five. You have one dollar fifty for every one dollar you owe. We write this as one point five to one. A business does the same check. Current assets are things it owns that will turn into cash within a year: cash, inventory, and money owed by customers. Current liabilities are debts it must pay within a year, such as money owed to suppliers or an overdraft.
-
-Method. The current ratio is current assets divided by current liabilities. The formula is given in the exam, but you must put the right figures in the right places. Assets go on top. Step one, find both figures for the year the question asks about. Step two, divide. You do not take anything away. Step three, round as the question says, usually to two decimal places, and write it against one. What does the answer mean? Above one, current assets are bigger than current liabilities, so they could cover the short-term debts. Below one, they could not.
-
-Worked example. Here is a real question from Paper one, June twenty twenty-three, about a chocolate shop. Its current assets are twenty-six thousand euros and its current liabilities are fourteen thousand eight hundred and fifty-two euros. Calculate the current ratio to two decimal places. It is worth two marks. Set up the formula with the figures. Twenty-six thousand on top, fourteen thousand eight hundred and fifty-two underneath. Divide. The calculator shows one point seven five zero six and more. To two decimal places, that is one point seven five, or one point seven five to one. So the shop has one euro seventy-five of current assets for every one euro it owes in the short term. That is above one.
-
-Common mistake. The most common mistake is turning the ratio upside down: liabilities divided by assets. That gives zero point five seven, which is wrong. Another mistake is taking inventory away first. That gives the acid test ratio, a different calculation. For the current ratio, use all the current assets.
-
-Your turn. Now you try. A café has current assets of nine thousand three hundred pounds and current liabilities of four thousand two hundred pounds. Calculate its current ratio to two decimal places. Pause here and work it out.
-
-Answer. Nine thousand three hundred divided by four thousand two hundred is two point two one four and more. To two decimal places, two point two one, or two point two one to one. The café has more than twice what it owes in the short term. Remember the method: find the two figures, divide assets by liabilities, then round and write it against one. Now try the practice questions for this type.
+Think of a shopkeeper in your bazaar. He has cash in his drawer, and goods on his shelves. But he also owes money to the man who brought the goods. Can he pay?
+What he has, that will turn into money within a year, is called current assets. In the exam, you write: current assets.
+What he must pay within a year is called current liabilities. A liability is a debt. In the exam, you write: current liabilities.
+The current ratio puts the two side by side. It tells us how much the business has, for every one it owes. So we divide what it has by what it owes.
+Copy this. Current ratio equals current assets divided by current liabilities.
+Ratio means one amount compared with another. The answer is written with colon one after it. A colon is two dots. It means, for every one.
+The scheme gives a mark for correctly substituting numbers into formula. That means writing the sum with the real numbers in it.
+Step one. Find the current assets, and the current liabilities.
+Step two. Write assets over liabilities, with the numbers. This is your working.
+Step three. Divide, on your calculator.
+Step four. Round as the question says, and add colon one.
+Exam trap! Do not turn the sum upside down. Liabilities never go on top.
+And do not take stock away first. Stock means goods not sold yet. Taking it away is a different ratio.
+A real exam question, June twenty twenty-three, Paper one. Irsi Chocolatier is a chocolate shop in Brussels. It has current assets of twenty-six thousand euros, and current liabilities of fourteen thousand, eight hundred and fifty-two euros. Calculate, to two decimal places, the current ratio. Two marks.
+Assets go on top. So twenty-six thousand, divided by fourteen thousand, eight hundred and fifty-two.
+The calculator shows one point seven five, and more digits. Two decimal places means two numbers after the dot. So one point seven five, to one.
+That is the mark scheme. One mark for the sum, one for the answer.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-two, Paper two. LEGO makes toys. In twenty nineteen it had current assets of thirty-four thousand, nine hundred and forty-six million D K K, and current liabilities of twelve thousand, seven hundred and sixty-three million. D K K is Danish money. Calculate, to two decimal places, the current ratio. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Thirty-four thousand, nine hundred and forty-six, divided by twelve thousand, seven hundred and sixty-three. That gives two point seven four, to one.
+So LEGO has nearly three, for every one it owes. Remember. Assets on top, liabilities underneath. Show the sum, round it, and write colon one.

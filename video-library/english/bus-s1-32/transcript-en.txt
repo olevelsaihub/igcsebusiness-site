@@ -1,11 +1,19 @@
-Idea. You have probably seen a shop near you close down. One month it is open, the next month the shutters are down. Business failure means a business has to stop trading and close. Often the end comes when a business cannot pay its debts when they are due. This is called insolvency. The question is always: what caused it?
-
-Method. There are four main causes. Cash-flow problems, when more cash goes out than comes in. Lack of finance, when it cannot raise the money it needs. Not being competitive, when rivals offer better prices, quality or service. And failing to adapt, when tastes or technology change and the business does not. To explain a cause, build a chain. Name the cause. Say what it does inside the business, such as cash running out or sales falling. Then finish at the end point: unpaid debts, losses, and closure. When the question names a business, use its facts. A shop with a new rival next door may lose competitiveness. A firm whose customers pay late may face cash-flow problems. Choose the cause the evidence points to.
-
-Worked example. Here is a question from Pearson's Paper two, June twenty twenty-one. Explain one reason why businesses fail. It is worth three marks: one reason, then two linked steps. Mark one is the reason. A business may fail because of cash-flow problems. Mark two explains it. More cash flows out of the business than flows in, so the money in its bank account runs down. Mark three finishes the chain. The business cannot pay its suppliers, wages or loan repayments on time, so creditors may take legal action and it may be forced to close.
-
-Common mistake. Mistake one: listing several causes with no explanation. A list earns only one mark. One cause, fully explained, earns all three. Mistake two: confusing cash with profit. A business can make a profit on paper and still fail, if customers pay late and it runs out of cash to pay its bills.
-
-Your turn. Now you try. A video game shop only sells games on discs, but most customers now download their games. Explain one reason why this shop might fail. Pause and decide.
-
-Answer. The shop has failed to adapt to a change in technology. Customers buy downloads instead, so its sales fall. With less money coming in, it makes losses and cannot pay its rent and suppliers, so it may have to close. That is the pattern for this type: name one cause, say what it does inside the business, then finish at closure. Now try the practice questions.
+Have you seen a shop in your bazaar with its shutter down, for good? That business has failed. Failed means it had to stop and close. Why does that happen? The exam wants one reason, and then what it leads to.
+One big reason is cash. Cash is the money you can spend right now. Imagine a tailor. Money goes out for cloth, wages and rent faster than customers pay him. In the exam, you write: cash flow problems, a greater outflow than inflow. Outflow is money going out. Inflow is money coming in.
+Another reason. A new shop opens next door, cheaper and better. Customers walk over to it. In the exam, you write: not competitive. A fall in demand, leading to a lack of revenue. Demand means how much people want to buy. Revenue is money from sales.
+Copy these. Cash flow problems, which lead to problems paying employees or suppliers. Suppliers are the people you buy from.
+A lack of finance. Finance means money for the business. No money, no inventory. Inventory is the stock you sell. A shopkeeper with empty shelves has nothing to offer.
+And new competitors, rivals challenging you for market share. Market share is your slice of all the sales.
+For three marks, build a chain. Step one. Name one reason.
+Step two. Say what happens because of it. Use the words, this means that. Imagine the examiner keeps asking you, and then what?
+Step three. Say where it ends, using, which leads to. Unpaid bills, no sales, or closing down. Stay with your one reason all the way. Do not jump to a second reason half way.
+Exam trap! Do not just list three reasons. The scheme says a list with no explanation gets one mark only.
+And do not start by saying what failure means. A definition earns nothing here.
+A real exam question, June twenty twenty-one, Paper two. Explain one reason why businesses fail. Three marks.
+Pick cash flow. Then more money goes out than comes in. So the business may struggle to pay its workers and suppliers. Reason, then explain, then result. Unpaid workers may leave, and unpaid suppliers may stop sending goods.
+Here is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-five, Paper two R. Explain one reason why some businesses fail. Three marks. Try a different chain this time, about prices. Think, what do customers do when something costs too much?
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Prices could be too high, and so not competitive. That could bring a fall in demand, leading to a lack of revenue. With too little money coming in, the business may not be able to carry on.
+Remember. One reason, explained. Then follow the chain to the end.

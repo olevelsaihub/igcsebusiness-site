@@ -1,11 +1,21 @@
-Idea. Imagine you sell homemade cookies. You take in sixty dollars, and the ingredients and boxes cost forty dollars. Sixty minus forty leaves twenty dollars. That is your profit. There are three profits to know. Profit takes away all costs. Gross profit takes away only the cost of sales, the direct cost of the goods sold. Operating profit is gross profit minus operating expenses, such as rent.
-
-Method. Step one, decide which profit is asked for. Step two, add up all the relevant costs. Leaving out one cost line is a common trap. Step three, subtract: revenue minus total costs. Step four, read the sign. Positive is a profit. Negative is a loss. Write which it is, with the currency.
-
-Worked example. Here is a real question from Paper two R in June 2019. A T-shirt costs eleven point zero five taka to make and sells for thirteen point seven five taka. Calculate the gross profit if fourteen thousand are sold. The currency is the Bangladeshi taka. Revenue is thirteen point seven five times fourteen thousand, which is one hundred and ninety-two thousand five hundred. Cost of sales is eleven point zero five times fourteen thousand, which is one hundred and fifty-four thousand seven hundred. Subtract. One hundred and ninety-two thousand five hundred minus one hundred and fifty-four thousand seven hundred is thirty-seven thousand eight hundred taka. It is positive, so it is a profit. Check by the quick route. Each T-shirt makes thirteen point seven five minus eleven point zero five, which is two taka seventy. Two point seven times fourteen thousand is also thirty-seven thousand eight hundred.
-
-Common mistake. A common mistake is giving the total costs as the answer. One hundred and fifty-four thousand seven hundred is the cost of sales, not the profit. Finish by subtracting. Another mistake is subtracting the wrong way round, or leaving out a cost line. Then a loss looks like a profit. Add every cost, and always do revenue minus costs.
-
-Your turn. Now you try. A market stall sells four hundred phone cases at six dollars each. Its costs are fifteen hundred dollars for stock, five hundred for rent and six hundred for wages. Calculate its profit or loss. Pause here and work it out.
-
-Answer. First, revenue. Four hundred cases at six dollars each is two thousand four hundred dollars. Next, add every cost line. Fifteen hundred plus five hundred plus six hundred is two thousand six hundred dollars. Now subtract. Two thousand four hundred minus two thousand six hundred is minus two hundred. The sign is negative, so the stall made a loss of two hundred dollars. Remember: revenue, all costs, subtract, read the sign. Now try the practice questions.
+Think of a boy who sells lemonade outside his school. Money comes in when children buy a glass. That money is called revenue. But he also pays for lemons, sugar and cups. Those are his costs. A cost is any money the business has to pay out.
+Take total costs away from revenue. If money is left, he made a profit. If the costs are bigger, he made a loss. Loss means he ended with less than he spent.
+Bigger shops work in two steps. First, sales minus cost of sales. Cost of sales means what the goods themselves cost. That gives gross profit. Then take away expenses, like rent. That gives operating profit. So each step takes away one more kind of cost.
+Copy these three lines. Profit equals revenue minus total costs.
+Gross profit is sales minus cost of sales.
+And the answer is always one of two words. It made a profit, or it made a loss. Put the money sign too.
+Step one. Look for which profit the question wants. Profit, gross profit, or operating profit.
+Step two. Add every cost line together. Labour, materials, everything.
+Step three. Subtract from revenue, and show the working line.
+Step four. Read the sign. Then write profit or loss, with the currency.
+Exam trap! In multiple choice, one answer is just the total costs, dressed up as a profit. The mark scheme says it is not correct.
+Another trap is taking away in the wrong order, and calling a profit a loss. If you sold lemonade for more than you spent, that is good news, so it must say profit. Start with the revenue. Then take the costs away from it.
+A real exam question, June twenty nineteen, Paper two R. A Yellow T-shirt costs eleven point zero five Taka to make. Yellow sells them for thirteen point seven five Taka. Calculate the gross profit for Yellow if it sold fourteen thousand T-shirts. Two marks.
+First, all the money in. Thirteen point seven five times fourteen thousand is one hundred and ninety-two thousand five hundred.
+The cost of all the shirts is one hundred and fifty-four thousand seven hundred. Take it away. Thirty-seven thousand eight hundred. It is a positive number, so it is a profit.
+That is the mark scheme. It also allows the short way, profit on one shirt, times the number sold.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-five, Paper one. A business sells gym equipment to Four Fitness. Read the four figures. Which statement is correct for this business? One mark.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Add the three costs. That makes eighty-eight thousand four hundred. Take it from the revenue. The answer is C. It made a profit of forty-three thousand seven hundred and sixty-five euros.
+Remember. Add all the costs first. Then revenue minus total costs, and say profit or loss. A bigger cost than revenue always means a loss.

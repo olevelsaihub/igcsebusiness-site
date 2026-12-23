@@ -1,11 +1,20 @@
-Idea. Think about your school. The head teacher is in charge of a few heads of department. Each head of department is in charge of several teachers. Drawn as a chart, it looks like this. The span of control is the number of workers a manager is directly responsible for. Here, the head teacher directly manages three people, so the span of control is three. The chain of command is the line of authority that instructions pass down, from the top of the business to the workers. More levels mean a longer chain. Delegation means a manager passes the authority to do a task to someone lower down. It frees the manager's time, and staff who feel trusted are often more motivated.
-
-Method. Step one. Define the term in your own words. Step two. Decide what the case shows: a wide or narrow span, or a long or short chain. Step three. State one benefit or reason. Step four. Link it to supervision, the speed and accuracy of communication, decision-making, or motivation.
-
-Worked example. Here is a real question from Paper two in June 2019. Explain one benefit to a business of having a short chain of command. It is worth three marks. Mark one is the benefit. Messages pass through fewer levels of management. Mark two explains why that helps. Instructions travel more directly, so they are less likely to be changed or misunderstood on the way. Mark three is the consequence. Problems are sorted out and decisions acted on more quickly, so fewer mistakes are made.
-
-Common mistake. The biggest mistake is mixing up the two terms. Span of control is how many people one manager controls. Chain of command is how many levels instructions pass through. Another mistake is stopping at communication is better. Always show the effect: fewer errors, or faster decisions.
-
-Your turn. Now you try. At a supermarket, one store manager directly supervises fifteen cashiers. Is this a wide or a narrow span of control? Give one problem it could cause. Pause and decide.
-
-Answer. Fifteen cashiers for one manager is a wide span of control. One problem: the manager cannot watch everyone closely, so mistakes may be missed and productivity may fall. Remember the method: define the term, decide what the case shows, state a benefit or problem, then link it to the effect on the business. Now try the practice questions.
+Think of one teacher with her class. She looks after many children. In a business, a manager looks after workers. How many workers she controls is called her span of control. Many is wide. Few is narrow, or short. A tuition teacher with three children has a narrow one.
+Now a school. The head tells a senior teacher. She tells the class teacher. He tells you. That path of orders, from top to bottom, is the chain of command. Each step is a level. Few levels make a short chain.
+And the teacher asks a monitor to collect the books. Passing a job down like this is delegation. The teacher hands over a task, so she has more time. A subordinate is someone lower than you.
+Copy these. Span of control is the number of workers controlled by one manager.
+Delegation is the passing of work from a superior to a subordinate. A superior is someone higher.
+A short chain of command has less levels to go through, so communication is faster.
+Step one. Spot the word. Span is how many people. Chain is how many levels.
+Step two. Give one benefit. A benefit is something good that the business gets.
+Step three. Say why it happens. Then say what that leads to. Think of speed, mistakes, watching over workers, or motivation, which means wanting to work hard.
+Step four. If the question names a business, use its jobs.
+Exam trap! When it says explain one benefit, starting with what the words mean earns nothing.
+Also, do not think wide is always good. With too many workers, the manager cannot watch them all. Think of one teacher with two classrooms at the same time. Supervision means watching and helping. Productivity means how much work gets done.
+A real exam question, June twenty twenty-four, Paper two. Explain one benefit to a business of having a short chain of command. Three marks.
+Benefit. Messages move faster. One mark. Why? Fewer levels on the way. Two. So the message gets changed less, and there are fewer mistakes. Three. Like the whispering game. More children in the line, more changes to the message.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! November twenty twenty-four, Paper two. Premier Inn runs hotels. State one reason why Premier Inn managers would delegate tasks to hotel employees. One mark. State means just give it, with a link to the hotel.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. The manager gets time for other tasks, such as greeting guests on arrival. Or, workers feel more motivated when trusted with jobs like filling the vending machines. A vending machine is a box that sells snacks and drinks.
+Remember. Span is how many workers. Chain is how many levels. Delegation passes work down. Always finish with what that does for the business.

@@ -1,11 +1,27 @@
-Idea. Before a school trip, you might write down the money you expect to get and spend each week. Then you can see early if you will run short, and do something about it. A cash-flow forecast estimates the cash expected to come in and go out each month in the future. Net cash flow is inflows minus outflows. The closing balance is the opening balance plus net cash flow, and it becomes next month's opening balance.
-
-Method. Step one: check the term. Net cash flow is always inflows minus outflows, and it is negative when more goes out than comes in. Look at February: net cash flow is minus two thousand. Step two: say what the forecast shows in advance, then step three, link it to an action. Seeing a shortfall early gives time to arrange an overdraft, delay spending, or show a bank before borrowing. Step four: remember the limit. A forecast is only an estimate. If sales fall or costs rise, the figures will be wrong.
-
-Worked example. Here is a real question from June 2023, Paper two. Explain one reason why cash-flow forecasting is important to a business. It is worth three marks. Mark one: the reason. The forecast shows in advance the months when cash may run short. Mark two: knowing early gives managers time to act, for example by arranging an overdraft or putting off a large purchase. Mark three: the business can keep paying its staff and suppliers that month, instead of running out of cash and being forced to close.
-
-Common mistake. A common mistake is subtracting the wrong way round. Net cash flow is inflows minus outflows. Another is saying a forecast guarantees success. It is only an estimate, and it can be wrong.
-
-Your turn. Now you try. A bike shop forecasts April inflows of six thousand dollars and outflows of eight thousand five hundred. Its opening balance is one thousand five hundred. What is the closing balance, and what should the shop do? Pause and decide.
-
-Answer. Net cash flow is six thousand minus eight thousand five hundred, which is minus two thousand five hundred. The closing balance is one thousand five hundred minus two thousand five hundred, which is minus one thousand dollars. So the shop should act now, for example arrange an overdraft of at least one thousand dollars, or delay a large purchase. Then it can still pay its suppliers and staff in April.
+Think of your family before Eid. Money is coming from father's pay. Money is going out for clothes and food. A wise mother writes it down before the month starts.
+A business does the same. It is called a cash flow forecast. Forecast means a guess about the future, made with care. Cash means money.
+Money coming in is the inflow. Money going out is the outflow. Picture a water tank, with one pipe filling it and one pipe emptying it.
+What is left in the tank is like the money the business has. The money at the start of a month is the opening balance. The money at the end is the closing balance.
+Copy these. Net cash flow is total cash inflow, take away total cash outflow.
+When cash outflow is greater than cash inflow, the business has a negative cash flow. Negative means below zero.
+The forecast helps a business plan for the future. It also helps a bank decide whether it should lend money. Lend means give now, to be paid back.
+Revenue means the money that comes in from sales. Insufficient funds means not enough money to pay for things.
+Step one. What does the question want? A reason it is important, or a limitation? A limitation is a weak point.
+Step two. Give one point only.
+Step three. Say what the business can see, or cannot see.
+Step four. Say what happens then. Use, so they can.
+Here is a canteen example. It sees that next month is a holiday, so few children will buy. So it orders less bread, and it does not run out of money.
+For a long question, give the good side and the weak side. Then decide how much the forecast really helps, and say why.
+Exam trap! A forecast does not make a business succeed. And the law does not force a business to make one.
+And if the question asks why it is important, do not just say what it is. A meaning gets no marks there.
+Also, a forecast is not the profit from last month. It looks forward, not back.
+A real exam question, June twenty twenty-three, Paper two. Explain one reason why cash flow forecasting is important to a business. Three marks.
+Reason: it shows when there may be too little money. So the business can make changes. That keeps it alive.
+That is the mark scheme.
+Take a moment... and read the mark scheme.
+Your turn! June twenty twenty-one, Paper one. Explain one limitation of a cash flow forecast when making business decisions. Three marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. It is a forecast, not an actual figure. Actual means real.
+It does not show what happens if goods are not sold. Or give a contingency plan, which means a backup plan, if this happens.
+Remember. It helps you plan ahead. But it is only an estimate, so it can be wrong.
+Your point might be different. That is fine, if you explain one weak point in three links. A list of three weak points, with no explanation, gets one mark at most.
