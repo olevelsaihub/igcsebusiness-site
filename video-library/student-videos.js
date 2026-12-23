@@ -20,7 +20,7 @@
     guidedAssets ||= chapterPlayerReady.then(() => new Promise(resolve => {
       if (window.olvMountGuidedPlayer) { resolve(window.olvMountGuidedPlayer); return; }
       const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = base + 'guided-player.css?v=54cc343a173f'; document.head.append(css);
-      const script = document.createElement('script'); script.src = base + 'guided-player.js?v=c232b004ac73';
+      const script = document.createElement('script'); script.src = base + 'guided-player.js?v=20261223a';
       script.onload = () => resolve(window.olvMountGuidedPlayer); script.onerror = () => resolve(null); document.head.append(script);
     }));
     return guidedAssets;
@@ -29,7 +29,7 @@
   let quizApi;
   function loadQuizApi() {
     quizApi ||= window.olvVideoQuiz ? Promise.resolve(window.olvVideoQuiz) : new Promise(resolve => {
-      const script = document.createElement('script'); script.src = base + 'video-questions.js?v=9db652c4d36c';
+      const script = document.createElement('script'); script.src = base + 'video-questions.js?v=20261223a';
       script.onload = () => resolve(window.olvVideoQuiz || null); script.onerror = () => resolve(null); document.head.append(script);
     });
     return quizApi;
