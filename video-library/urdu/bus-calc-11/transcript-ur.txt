@@ -1,0 +1,25 @@
+اپنی pocket money سوچیں۔ امی کہتی ہیں، next month سے آپ کو زیادہ ملے گا۔ وہ صرف extra نہیں دیتیں۔ آپ کو پرانے پیسے اور extra، together ملتے ہیں۔
+Percent یعنی ہر one hundred میں سے۔ Twenty percent یعنی ہر one hundred میں سے twenty۔ shop میں tax لگے تو price up جاتی ہے۔ Discount، یعنی پیسے کم، price کو down کرتا ہے۔
+تو percent question کے two کام ہیں۔ پہلا، change کتنا ہے؟ دوسرا، new total کیا ہے؟ question تقریباً ہمیشہ new total مانگتا ہے۔
+ایک tailor سوچیں جو suit کے پیسے لیتا ہے۔ کپڑا مہنگا ہو تو وہ تھوڑا اوپر add کرتا ہے۔ new price پرانی price جمع وہ تھوڑا سا ہے۔
+یہ لکھ لیں۔ پہلے طریقے میں two lines ہیں۔ percentage amount نکالیں، پھر اسے add کریں۔
+Second طریقے میں one line ہے۔ Multiplier ایک ہی number ہے جو دونوں کام کرتا ہے۔ Twenty percent rise کے لیے یہ one point two ہے۔
+Examiner correctly substituting کا mark دیتا ہے، یعنی sum میں اپنے numbers ڈالنا۔
+Step one۔ starting number ڈھونڈیں۔ اگر بہت سے items ہوں، تو پہلے total نکالیں۔
+Step two۔ یہ اوپر جا رہا ہے، یا نیچے؟
+Step three۔ percentage amount نکالیں۔ start کو percent سے multiply کریں، پھر one hundred سے divide کریں۔
+Step four۔ rise ہو تو add کریں۔ discount ہو تو minus کریں۔ اپنی working دکھائیں۔
+اگر money off والی کئی چیزیں خریدیں، تو پہلے سب کی price نکالیں۔ پھر percent ایک ہی بار کم کریں۔
+Words غور سے پڑھیں۔ Growth، pay rise، tax اور interest سب اوپر جاتے ہیں۔ Interest یعنی قرض کے پیسوں پر واپس دیے جانے والے extra پیسے۔
+Exam trap! percentage amount پر stop نہ کریں۔ One point three zero صرف tax ہے۔ یہ selling price نہیں۔
+اور percent کو plain number کی طرح add نہ کریں۔ Six point five plus twenty غلط ہے۔ پہلے amount نکالیں۔
+money میں عام طور پر point کے بعد two places ہوتی ہیں۔ تو one pound thirty کو one point three zero لکھتے ہیں۔
+ایک real exam question، June twenty twenty-two، Paper two R۔ Cadbury ایک chocolate cake six pounds fifty میں بناتی ہے۔ twenty percent tax added ہوتا ہے۔ Calculate the selling price. Two marks.
+Added یعنی price اوپر جائے گی۔ six pounds fifty کا Twenty percent ہوا one pound thirty۔ اسے start میں add کریں۔
+یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! November twenty twenty-three، Paper two۔ Kraft Heinz کے ایک employee کو fifteen thousand seven hundred and fifty dollars ملتے ہیں۔ fourteen percent bonus، یعنی extra pay، دیا جاتا ہے۔ What is the total pay? Two marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ salary کا Fourteen percent ہوا two thousand two hundred and five dollars۔ اسے Add کریں، تو total pay ہوئی seventeen thousand nine hundred and fifty-five dollars۔
+یاد رکھیں۔ amount نکالیں، پھر add کریں، یا minus کریں۔ یا multiplier استعمال کریں، one point one four۔
+اگر آپ نے صرف two thousand two hundred and five لکھا، تو آپ آدھے راستے میں رک گئے۔ یہ صرف bonus ہے۔ question نے total pay پوچھی تھی، تو salary بھی جواب میں ہونی چاہیے۔

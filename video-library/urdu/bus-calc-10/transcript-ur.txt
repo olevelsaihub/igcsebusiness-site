@@ -1,0 +1,20 @@
+سوچیں ایک boy bazaar کی shop پر مدد کرتا ہے۔ جب بھی وہ کچھ بیچتا ہے، owner اسے price کا ایک چھوٹا slice دیتا ہے۔ Boy کو پوری price نہیں ملتی۔ صرف slice۔
+بیچنے پر ملنے والے slice کو commission کہتے ہیں۔ Exam میں آپ لکھیں: commission۔
+Slice کتنا بڑا ہے؟ یہ percentage میں دیا جاتا ہے۔ Per cent یعنی ہر hundred میں سے۔ تو two per cent یعنی ہر hundred میں سے two۔ Decimal میں، two divided by one hundred equals zero point zero two۔
+پھر amount کو اس decimal سے multiply کریں۔ یہی طریقہ bonus، یعنی extra pay، interest، یعنی قرض لینے کا charge، اور discount، یعنی پیسے کم، نکالتا ہے۔
+یہ لکھ لیں۔ One mark کے لیے صحیح numbers formula میں رکھیں۔ Scheme کہتی ہے: substituting numbers into formula.
+اور صرف صحیح جواب بھی full marks لیتا ہے۔ Scheme کہتی ہے: correct numerical answer without working. پھر بھی working ہمیشہ دکھائیں۔ یہ ایک mark بچا سکتی ہے۔
+Step one۔ وہ amount ڈھونڈیں جس کا percentage لینا ہے۔
+Step two۔ Percentage کو decimal بنائیں۔ One hundred سے divide کریں۔
+Step three۔ Multiply کریں۔ اگر items یا لوگ زیادہ ہوں، تو اس number سے بھی multiply کریں۔
+Step four۔ بس وہیں رک جائیں۔ جیسے کہا ہو round کریں، اور money unit لگائیں۔
+Exam trap one! Slice کو واپس price میں add نہ کریں۔ Question صرف slice چاہتا ہے۔
+Exam trap two! Decimal point غلط لگانا۔ Seven point five per cent ہے zero point zero seven five، نہ کہ zero point seven five۔
+ایک real exam question، November twenty twenty-three، Paper one۔ Iceland کا ایک clothing business men's jumpers thirty-four thousand krona میں بیچتا ہے۔ جو worker jumper بیچے اسے price کا two per cent ملتا ہے۔ Calculate the commission paid to an employee selling twelve jumpers. Two marks.
+پہلے ایک jumper۔ Thirty-four thousand times zero point zero two equals six hundred and eighty krona۔ Twelve jumpers ہیں، تو six hundred and eighty times twelve equals eight thousand one hundred and sixty۔
+یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-three، Paper two۔ ایک furniture shop ten years کے بعد worker کو reward دیتی ہے۔ Bonus سالانہ earnings کا seven point five per cent ہے، اور earnings one hundred and seventy-seven thousand and seventy Swedish kronor ہیں۔ Calculate the bonus, to two decimal places. Two marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ One hundred and seventy-seven thousand and seventy times zero point zero seven five۔ It equals thirteen thousand two hundred and eighty point two five kronor۔ صرف bonus۔ Earnings کو add نہ کریں۔
+یاد رکھیں۔ Percentage کو one hundred سے Divide کریں، پھر multiply۔ اپنی working دکھائیں، اور slice پر رک جائیں۔

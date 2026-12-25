@@ -1,0 +1,20 @@
+ایک boy school fair میں lemonade بیچتا ہے۔ پہلے وہ اپنی table کے پیسے دیتا ہے۔ Cups جتنے بھی بکیں، یہ cost وہی رہتی ہے۔ اسے fixed costs کہتے ہیں۔
+ہر cup کے lemons اور sugar variable costs ہیں۔ یہ ہر cup کے ساتھ بڑھتی ہیں۔ Fixed اور variable مل کر total costs ہیں۔ بیچنے سے آیا پیسہ total revenue ہے۔
+اب ایک graph سوچیں۔ سیدھا آگے cups کی گنتی۔ اوپر کو money۔ ایک line costs دکھاتی ہے۔ Table کی وجہ سے اوپر سے شروع ہوتی ہے۔ دوسری line revenue دکھاتی ہے۔ Zero سے شروع ہو کر تیز چڑھتی ہے۔ اس picture کو break-even chart کہتے ہیں۔
+دیکھیں دونوں کہاں cross کرتی ہیں؟ وہ break-even point ہے۔ Exam میں آپ لکھیں: when total costs and total revenue are the same.
+یہ لکھ لیں۔ Chart کیوں useful ہے؟ Business دیکھ سکتا ہے کب وہ moving into profit ہے، اور what if questions پوچھ سکتا ہے، جیسے what if ہم price بدلیں؟
+مگر اس کی limits ہیں۔ یہ assume کرتا ہے کہ سارا مال sold ہو گیا۔ Costs اور revenue کو straight line میں دکھاتا ہے۔ اور یہ predictions پر بنا ہے، یعنی future کے اندازے۔ اصل دن بارش ہو سکتی ہے، اور lemonade کوئی نہ لے۔
+Three mark Explain کے لیے، step one، ایک limitation لکھیں۔ Limitation یعنی وہ کام جو یہ اچھی طرح نہیں کر سکتا۔
+Step two۔ بتائیں اس کی وجہ سے کیا غلط ہو سکتا ہے۔ This means that۔
+Step three۔ بتائیں business کے لیے نتیجہ کیا ہے، جیسے پیسہ ڈوبنا یا stock ضائع ہونا۔ ایک جڑا ہوا sentence لکھیں، تاکہ examiner ہر link دیکھ سکے۔
+Exam trap! پہلے break-even کا مطلب explain نہ کریں۔ یہاں No marks are awarded for a definition.
+اور point کدھر move کرتا ہے، یاد رکھیں۔ زیادہ costs اسے اوپر لے جاتی ہیں۔ زیادہ selling price اسے نیچے لاتی ہے۔
+ایک real exam question، November twenty twenty-five، Paper two۔ Explain one limitation of a break-even chart. Three marks.
+Chart guesses استعمال کرتا ہے۔ تو forecast غلط ہو سکتا ہے۔ پھر business وہ چیزیں buy کر سکتا ہے جو استعمال نہ ہوں۔ Resources یعنی استعمال کی چیزیں، جیسے money، materials اور workers کا time۔
+اور یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! November twenty twenty-four، Paper one۔ Which one of the following would increase the break-even point? A, lower fixed costs. B, higher variable costs. C, a higher selling price. D, lower total costs. One mark.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ B, an increase in the variable costs. ہر cup بنانا مہنگا ہوا، تو ہر ایک سے کم بچتا ہے، اور زیادہ بیچنے پڑتے ہیں۔
+باقی تین break-even point کو lower کرتے ہیں، تو وہ غلط ہیں۔
+یاد رکھیں۔ Break-even وہ ہے جہاں total costs اور total revenue ملتے ہیں۔ اور chart اتنا ہی اچھا ہے جتنی اس کی predictions۔

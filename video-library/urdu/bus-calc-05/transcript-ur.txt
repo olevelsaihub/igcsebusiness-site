@@ -1,0 +1,21 @@
+ایک لڑکے کا سوچیں جو school کے باہر lemonade بیچتا ہے۔ بچے glass خریدتے ہیں تو money آتی ہے۔ اس پیسے کو revenue کہتے ہیں۔ لیکن وہ lemon، sugar اور cups کے پیسے دیتا بھی ہے۔ یہ اس کے costs ہیں۔ Cost وہ پیسہ ہے جو business کو دینا پڑتا ہے۔
+Revenue میں سے total costs نکالیں۔ پیسہ بچے تو profit۔ Costs زیادہ ہوں تو loss۔ Loss یعنی جتنا خرچ کیا اس سے کم ملا۔
+بڑی shops two steps میں کرتی ہیں۔ پہلے sales minus cost of sales۔ Cost of sales یعنی خود سامان کی قیمت۔ اس سے gross profit ملتا ہے۔ پھر expenses نکالیں، جیسے rent۔ اس سے operating profit ملتا ہے۔ ہر step ایک اور قسم کی cost نکالتا ہے۔
+یہ three lines لکھ لیں۔ Profit equals revenue minus total costs.
+Gross profit is sales minus cost of sales.
+اور جواب ہمیشہ two میں سے one ہوتا ہے۔ Profit ہوا، یا loss ہوا۔ Money کا sign بھی لگائیں۔
+Step one۔ دیکھیں question کون سا profit مانگتا ہے۔ Profit، gross profit، یا operating profit۔
+Step two۔ ہر cost line جمع کریں۔ Labour، materials، سب کچھ۔
+Step three۔ Revenue میں سے minus کریں، اور working line دکھائیں۔
+Step four۔ Sign دیکھیں۔ پھر currency کے ساتھ profit یا loss لکھیں۔
+Exam trap! Multiple choice میں ایک option صرف total costs ہوتا ہے، profit کے بھیس میں۔ Mark scheme کہتی ہے یہ correct نہیں۔
+دوسرا trap ہے الٹی طرف سے minus کرنا، اور profit کو loss کہنا۔ اگر lemonade خرچ سے زیادہ کی بکی، تو یہ اچھی خبر ہے، profit ہی لکھنا ہے۔ Revenue سے شروع کریں۔ پھر اس میں سے costs نکالیں۔
+ایک real exam question، June twenty nineteen، Paper two R۔ A Yellow T-shirt costs eleven point zero five Taka to make. Yellow sells them for thirteen point seven five Taka. Calculate the gross profit for Yellow if it sold fourteen thousand T-shirts. Two marks.
+پہلے ساری آنے والی money۔ Thirteen point seven five times fourteen thousand، یعنی one hundred and ninety-two thousand five hundred۔
+ساری shirts کی cost ہے one hundred and fifty-four thousand seven hundred۔ اسے minus کریں۔ Thirty-seven thousand eight hundred۔ یہ positive number ہے، تو profit ہے۔
+یہ رہی mark scheme۔ چھوٹا طریقہ بھی allowed ہے، ایک shirt کا profit، times بکی ہوئی تعداد۔
+ذرا رکیں... اور mark scheme پڑھیں۔
+اب آپ کی باری! June twenty twenty-five، Paper one۔ ایک business Four Fitness کو gym equipment بیچتا ہے۔ سارے four figures پڑھیں۔ Which statement is correct for this business? One mark.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ three costs کو Add کریں۔ Eighty-eight thousand four hundred بنتا ہے۔ اسے revenue میں سے minus کریں۔ Answer ہے C۔ It made a profit of forty-three thousand seven hundred and sixty-five euros.
+یاد رکھیں۔ پہلے ساری costs کو Add کریں۔ پھر revenue minus total costs، اور profit یا loss بولیں۔ Revenue سے بڑی cost کا مطلب ہمیشہ loss ہے۔

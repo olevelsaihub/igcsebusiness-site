@@ -1,0 +1,24 @@
+road کے کنارے ایک chai dhaba سوچیں۔ owner shop کا rent دیتا ہے۔ چاہے وہ بہت سے cups بیچے، یا ایک بھی نہیں، rent وہی رہتا ہے۔ یہ fixed cost ہے۔ Cost یعنی وہ money جو business کو دینی پڑتی ہے۔
+لیکن چائے کے ہر cup کو milk، sugar اور پتی چاہیے۔ More cups، تو زیادہ پیسہ خرچ۔ یہ variable cost ہے۔ Variable یعنی جو بدلتی ہے۔ Unit یعنی ایک چیز، جیسے ایک cup۔
+دونوں کو جوڑیں تو total cost ملتی ہے۔ Exam میں آپ write کریں: total fixed costs and variable costs.
+یہ لکھ لیں۔ Fixed costs زیادہ بنانے سے change نہیں ہوتیں۔ جیسے rent۔
+Variable costs per unit ہر ایک item کے لیے دوبارہ دینی پڑتی ہیں۔ Output یعنی آپ کتنی چیزیں بناتے ہیں۔
+اور اب sum۔ Variable cost per unit، times output... پھر fixed costs add کریں۔
+school canteen سوچیں۔ canteen کا rent ہر مہینے same رہتا ہے۔ لیکن ہر sandwich کی bread کے پیسے ہر بار دوبارہ دینے پڑتے ہیں۔
+Step one۔ three numbers ڈھونڈیں۔ Fixed cost، variable cost per unit، اور کتنے units۔
+Step two۔ variable cost per unit کو units کی تعداد سے multiply کریں۔
+Step three۔ Fixed cost add کریں، صرف ایک بار۔
+Step four۔ جواب money unit کے ساتھ لکھیں، اور اپنی working دکھائیں۔
+ہر number میں time same رکھیں۔ اگر fixed cost ایک مہینے کی ہے، تو units بھی ایک مہینے کے گنیں۔
+Exam trap! fixed cost کو صرف ایک unit کی variable cost میں add نہ کریں۔ اس سے باقی سارے units بھول جاتے ہیں۔
+ایک اور trap۔ table میں selling price ہو سکتی ہے۔ یہ وہ ہے جو customers دیتے ہیں، cost نہیں۔ اسے چھوڑ دیں۔ پہلے Multiply کریں، پھر add۔
+Multiple-choice question میں غلط letters انہی mistakes سے بنتے ہیں۔ تو پہلے sum خود حل کریں، پھر اپنا number ڈھونڈیں۔
+ایک real exam question، June twenty twenty-two، Paper one۔ The Better Toy Store کا figure one hundred and sixty wooden toy carts کے بارے میں ہے۔ Variable costs per unit, zero point nine three. Fixed costs, five hundred and fifty-five point three one. Calculate the total costs. Two marks.
+پہلے Multiply۔ Zero point nine three times one hundred and sixty ہوا one hundred and forty-eight point eight۔ اب fixed costs add کریں۔
+یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! June twenty twenty-four، Paper two۔ Jewellery For You ہر مہینے two hundred and forty items بناتی ہے۔ Table پڑھیں۔ Which is the total monthly cost? One mark.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ B۔ Two hundred and forty times twelve ہوا two thousand eight hundred and eighty۔ six hundred add کریں، تو three thousand four hundred and eighty euros۔
+یاد رکھیں۔ پہلے variable cost کو units سے Multiply کریں۔ پھر fixed costs add کریں، اور price کو باہر رکھیں۔
+اگر آپ نے صرف ایک item کا sum کیا، یا price استعمال کی، تو three numbers پر واپس جائیں۔ زیادہ بنانے پر کون سا بدلتا ہے؟ کون سا same رہتا ہے؟ پھر دل میں ایک بار دوبارہ try کریں۔

@@ -1,0 +1,19 @@
+اپنی school canteen سوچیں۔ ایک man samosas بیچتا ہے۔ کتنا money آتا ہے؟ ایک samosa کی price لیں، اور اسے times کریں جتنے وہ بیچتا ہے۔
+Business میں، بیچنے سے آنے والے پیسے کو revenue کہتے ہیں۔ Exam میں آپ لکھیں: revenue equals price times quantity. Quantity یعنی کتنے۔ تو زیادہ لوگ خریدیں، تو quantity بڑھتی ہے، اور revenue بھی۔
+Pay بھی ایسے ہی ہے۔ ایک worker کو ہر hour، یا ہر day کے پیسے ملتے ہیں۔ اسے Times کریں hours کے number سے، یا workers کے number سے۔ ساری pay کا بڑا لفظ ہے remuneration۔
+یہ لکھ لیں۔ Rate یعنی ایک چیز کی amount۔ ایک battery، ایک hour، ایک worker۔
+Mark scheme one mark دیتی ہے for correctly substituting numbers into formula. Substituting یعنی numbers کو formula میں ڈالنا۔ تو آخری sum غلط بھی ہو، صحیح set-up سے mark مل سکتا ہے۔
+اور question کہتا ہے: show your working. Working یعنی راستے میں کیے گئے sums۔
+Step one۔ Rate ڈھونڈیں۔ یعنی ایک item کی price، یا ایک hour کی pay۔
+Step two۔ Quantity ڈھونڈیں۔ غور سے پڑھیں۔ کیا ہر month ہے، پورے year کے لیے؟ کیا three factories ہیں؟ سب گنیں۔
+Step three۔ Multiply کریں، اور sum write کریں۔ پھر answer money sign کے ساتھ لکھیں۔
+Exam trap! Samsung کی three factories تھیں، جن میں one hundred and twenty-five، one hundred and forty، اور two hundred and ten workers تھے۔ صرف one factory لینا غلط ہے۔ تینوں Add کریں، پھر times one hundred and twenty euros۔
+دوسرا trap۔ غلط money figure نہ اٹھائیں۔ ایک question میں، six hundred pounds fixed cost تھا، price نہیں۔ Fixed cost وہ bill ہے جو same رہتا ہے۔
+ایک real exam question، November twenty twenty-four، Paper one۔ Saha robots بناتا ہے۔ Battery pack کی price ninety dollars ہے۔ Twenty twenty-three میں اس نے five battery packs every month بیچے۔ Calculate the total revenue from the battery packs sold in twenty twenty-three. Two marks.
+ہر ایک ninety dollars، مہینے میں five۔ Five times ninety ہوئے four hundred and fifty۔ بس؟ نہیں! یہ ایک month ہے۔ سال میں twelve مہینے ہیں، تو four hundred and fifty کو twelve سے ضرب دیں۔
+تو total ہوا five thousand four hundred dollars۔ یہ رہی mark scheme۔
+تھوڑا time لیں... اور mark scheme آرام سے پڑھیں۔
+اب آپ کی باری! November twenty twenty-four، Paper two۔ Premier Inn کے employees کو overtime کا fifteen pounds twenty-seven pence an hour ملتا ہے۔ Overtime یعنی extra hours۔ Calculate what an employee would earn for six hours of overtime. Two decimal places. Two marks.
+اپنا جواب بولیں۔ جب تیار ہوں، تو Continue to Answer دبائیں۔
+جواب۔ Fifteen point two seven، times six۔ یہ equals ninety-one pounds and sixty-two pence۔
+یاد رکھیں۔ ایک کی Price یا pay، times کتنے۔ اور time check کریں: one month، one year نہیں ہوتا۔

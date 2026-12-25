@@ -486,7 +486,7 @@ if (typeof document !== 'undefined') {
   window.olvLoadVideoQuiz = function loadVideoQuiz(typeId, language, steps) {
     if (!typeId || !playerSrc) return Promise.resolve(null);
     const ready = window.olvVideoQuiz ? Promise.resolve() : new Promise((resolve, reject) => {
-      const script = document.createElement('script'); script.src = new URL('video-questions.js?v=20261223b', playerSrc).href;
+      const script = document.createElement('script'); script.src = new URL('video-questions.js?v=20261223c', playerSrc).href;
       script.onload = resolve; script.onerror = reject; document.head.append(script);
     });
     return ready.then(() => window.olvVideoQuiz.load(typeId, language, steps)).catch(() => null);
@@ -495,7 +495,7 @@ if (typeof document !== 'undefined') {
     const video = document.querySelector('#lesson[data-guided-lesson]'), config = document.getElementById('guided-steps');
     if (!video || !config) return;
     const steps = JSON.parse(config.textContent);
-    const page = location.pathname.match(/\/(english|urdu)\/(bus-[a-z0-9-]+)\//);
+    const page = location.pathname.match(/\/(english|urdu)\/([a-z]+-[a-z0-9-]+)\//);
     window.olvLoadVideoQuiz(page && page[2].toUpperCase(), page && (page[1] === 'urdu' ? 'ur' : 'en'), steps).then(quiz => {
       window.olvMountGuidedPlayer(video, steps, {quiz, chapterButtons:document.querySelectorAll('[data-time]'),restart:document.getElementById('restart')});
     });
